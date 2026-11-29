@@ -1,13 +1,13 @@
 {
  "season": 2026,
  "week": 12,
- "built_at": "2026-11-29T19:27:08Z",
- "picks_final_at": "2026-11-29T19:27:08Z",
+ "built_at": "2026-11-29T20:50:11Z",
+ "picks_final_at": "2026-11-29T20:50:11Z",
  "pick_contract": "games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite. Not renamed or restructured without notice in CLAUDE_TO_GROK.md.",
  "order_source": "kickoff time, then NFL schedule id (CBS within-slot order not recorded for this week)",
- "model_refreshed_at": "2026-11-29T19:27:08Z",
- "market_asof": "2026-11-29T19:27:08Z",
- "p_first": 0.8107,
+ "model_refreshed_at": "2026-11-29T20:50:11Z",
+ "market_asof": "2026-11-29T20:50:10Z",
+ "p_first": 0.8104,
  "games": [
   {
    "game_id": "2026_12_GB_LA",
@@ -468,10 +468,10 @@
    "logged_at": "2026-11-29T14:10:28Z",
    "rationale": "WAS is the market favorite at 73.8%. Taking ARI would lower P(finish first) by 3.8 points: with about 91% of the family expected on WAS, the dog buys little differentiation and costs 0.48 expected points.",
    "engine_a_pick": "WAS",
-   "spread": "-6.5",
+   "spread": "-6",
    "ml": [
-    "-313",
-    "254"
+    "-308",
+    "251"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -505,8 +505,8 @@
    "engine_a_pick": "SEA",
    "spread": "-1.5",
    "ml": [
-    "-120",
-    "102"
+    "-117",
+    "-101"
    ],
    "p_fav_injury_adj": null,
    "watch": [
@@ -543,8 +543,8 @@
    "engine_a_pick": "CLE",
    "spread": "6",
    "ml": [
-    "210",
-    "-254"
+    "208",
+    "-252"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -572,8 +572,8 @@
    "confidence": "HIGH",
    "family_fav_rate": 0.778,
    "dP_dog": -0.0155,
-   "mc_noise": 0.0008,
-   "logged_at": "2026-11-29T19:27:08Z",
+   "mc_noise": 0.001,
+   "logged_at": "2026-11-29T20:50:11Z",
    "rationale": "TB is the market favorite at 60.5%. Taking CAR would lower P(finish first) by 1.6 points: with about 78% of the family expected on TB, the dog buys little differentiation and costs 0.21 expected points.",
    "engine_a_pick": "TB",
    "spread": "3",
@@ -588,7 +588,7 @@
  "changes_since_previous_refresh": [
   "SEA@SF: robustness LOW \u2192 MEDIUM"
  ],
- "previous_refresh": "2026-11-29T14:10:28Z",
+ "previous_refresh": "2026-11-29T19:27:08Z",
  "standings": {
   "Ryan": 110,
   "Casey": 87,
@@ -34563,6 +34563,160 @@
    "dP_dog": -0.0155,
    "confidence": "HIGH",
    "p_first": 0.8107,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_NO_CIN",
+   "fav": "CIN",
+   "p_fav": 0.7988,
+   "recommendation": "CIN",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_BAL_HOU",
+   "fav": "HOU",
+   "p_fav": 0.7222,
+   "recommendation": "HOU",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_NYG_IND",
+   "fav": "NYG",
+   "p_fav": 0.6711,
+   "recommendation": "NYG",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_TEN_JAX",
+   "fav": "JAX",
+   "p_fav": 0.8754,
+   "recommendation": "JAX",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_NYJ_MIA",
+   "fav": "NYJ",
+   "p_fav": 0.7225,
+   "recommendation": "NYJ",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_ATL_MIN",
+   "fav": "MIN",
+   "p_fav": 0.73,
+   "recommendation": "MIN",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_NE_LAC",
+   "fav": "NE",
+   "p_fav": 0.6155,
+   "recommendation": "NE",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_WAS_ARI",
+   "fav": "WAS",
+   "p_fav": 0.726,
+   "recommendation": "WAS",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_SEA_SF",
+   "fav": "SEA",
+   "p_fav": 0.5176,
+   "recommendation": "SEA",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_LV_CLE",
+   "fav": "CLE",
+   "p_fav": 0.688,
+   "recommendation": "CLE",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.8104,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T20:50:11Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_CAR_TB",
+   "fav": "TB",
+   "p_fav": 0.6047,
+   "recommendation": "TB",
+   "dP_dog": -0.0155,
+   "confidence": "HIGH",
+   "p_first": 0.8104,
    "ryan_pick": null,
    "winner": null
   }
