@@ -1,13 +1,13 @@
 {
  "season": 2026,
  "week": 12,
- "built_at": "2026-11-27T05:06:12Z",
- "picks_final_at": "2026-11-27T05:06:12Z",
+ "built_at": "2026-11-29T13:14:31Z",
+ "picks_final_at": "2026-11-29T13:14:31Z",
  "pick_contract": "games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite. Not renamed or restructured without notice in CLAUDE_TO_GROK.md.",
  "order_source": "kickoff time, then NFL schedule id (CBS within-slot order not recorded for this week)",
- "model_refreshed_at": "2026-11-27T05:06:12Z",
- "market_asof": "2026-11-27T05:06:11Z",
- "p_first": 0.8227,
+ "model_refreshed_at": "2026-11-29T13:14:31Z",
+ "market_asof": "2026-11-29T13:14:30Z",
+ "p_first": 0.8171,
  "games": [
   {
    "game_id": "2026_12_GB_LA",
@@ -168,9 +168,9 @@
    "weekday": "FRI",
    "kickoff_ct": "2:00 PM CT",
    "kickoff_iso": "2026-11-27T14:00:00-05:00",
-   "result": null,
-   "away_score": null,
-   "home_score": null,
+   "result": 22.0,
+   "away_score": "5",
+   "home_score": "27",
    "ryan_pick": null,
    "fav": "DEN",
    "dog": "PIT",
@@ -188,11 +188,13 @@
    "engine_a_pick": "DEN",
    "spread": "-4.5",
    "ml": [
-    "-247",
-    "204"
+    "-239",
+    "198"
    ],
    "p_fav_injury_adj": null,
-   "watch": []
+   "watch": [],
+   "winner": "PIT",
+   "pick_correct": false
   },
   {
    "game_id": "2026_12_NO_CIN",
@@ -209,22 +211,22 @@
    "ryan_pick": null,
    "fav": "CIN",
    "dog": "NO",
-   "p_fav": 0.8162,
+   "p_fav": 0.8136,
    "pick": "CIN",
    "pick_name": "Bengals",
    "fav_name": "Bengals",
    "dog_name": "Saints",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0416,
-   "mc_noise": 0.0009,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "CIN is the market favorite at 81.6%. Taking NO would lower P(finish first) by 4.2 points: with about 91% of the family expected on CIN, the dog buys little differentiation and costs 0.63 expected points.",
+   "dP_dog": -0.0443,
+   "mc_noise": 0.0005,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "CIN is the market favorite at 81.4%. Taking NO would lower P(finish first) by 4.4 points: with about 91% of the family expected on CIN, the dog buys little differentiation and costs 0.63 expected points.",
    "engine_a_pick": "CIN",
-   "spread": "10",
+   "spread": "9.5",
    "ml": [
-    "423",
-    "-562"
+    "416",
+    "-548"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -244,22 +246,22 @@
    "ryan_pick": null,
    "fav": "HOU",
    "dog": "BAL",
-   "p_fav": 0.7383,
+   "p_fav": 0.7197,
    "pick": "HOU",
    "pick_name": "Texans",
    "fav_name": "Texans",
    "dog_name": "Ravens",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0356,
-   "mc_noise": 0.0011,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "HOU is the market favorite at 73.8%. Taking BAL would lower P(finish first) by 3.6 points: with about 91% of the family expected on HOU, the dog buys little differentiation and costs 0.48 expected points.",
+   "dP_dog": -0.0347,
+   "mc_noise": 0.0028,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "HOU is the market favorite at 72.0%. Taking BAL would lower P(finish first) by 3.5 points: with about 91% of the family expected on HOU, the dog buys little differentiation and costs 0.44 expected points.",
    "engine_a_pick": "HOU",
    "spread": "6.5",
    "ml": [
-    "267",
-    "-332"
+    "243",
+    "-298"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -279,7 +281,7 @@
    "ryan_pick": null,
    "fav": "NYG",
    "dog": "IND",
-   "p_fav": 0.7136,
+   "p_fav": 0.6908,
    "pick": "NYG",
    "pick_name": "Giants",
    "fav_name": "Giants",
@@ -287,14 +289,14 @@
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
    "dP_dog": -0.0308,
-   "mc_noise": 0.0027,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "NYG is the market favorite at 71.4%. Taking IND would lower P(finish first) by 3.1 points: with about 91% of the family expected on NYG, the dog buys little differentiation and costs 0.43 expected points.",
+   "mc_noise": 0.0015,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "NYG is the market favorite at 69.1%. Taking IND would lower P(finish first) by 3.1 points: with about 91% of the family expected on NYG, the dog buys little differentiation and costs 0.38 expected points.",
    "engine_a_pick": "NYG",
-   "spread": "-6",
+   "spread": "-4.5",
    "ml": [
-    "-287",
-    "236"
+    "-255",
+    "211"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -314,22 +316,22 @@
    "ryan_pick": null,
    "fav": "NYJ",
    "dog": "MIA",
-   "p_fav": 0.683,
+   "p_fav": 0.7071,
    "pick": "NYJ",
    "pick_name": "Jets",
    "fav_name": "Jets",
    "dog_name": "Dolphins",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0277,
-   "mc_noise": 0.0013,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "NYJ is the market favorite at 68.3%. Taking MIA would lower P(finish first) by 2.8 points: with about 91% of the family expected on NYJ, the dog buys little differentiation and costs 0.37 expected points.",
+   "dP_dog": -0.0343,
+   "mc_noise": 0.0008,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "NYJ is the market favorite at 70.7%. Taking MIA would lower P(finish first) by 3.4 points: with about 91% of the family expected on NYJ, the dog buys little differentiation and costs 0.41 expected points.",
    "engine_a_pick": "NYJ",
-   "spread": "-5.5",
+   "spread": "-6",
    "ml": [
-    "-246",
-    "203"
+    "-279",
+    "228"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -349,22 +351,22 @@
    "ryan_pick": null,
    "fav": "MIN",
    "dog": "ATL",
-   "p_fav": 0.7269,
+   "p_fav": 0.7223,
    "pick": "MIN",
    "pick_name": "Vikings",
    "fav_name": "Vikings",
    "dog_name": "Falcons",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0348,
-   "mc_noise": 0.001,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "MIN is the market favorite at 72.7%. Taking ATL would lower P(finish first) by 3.5 points: with about 91% of the family expected on MIN, the dog buys little differentiation and costs 0.45 expected points.",
+   "dP_dog": -0.0326,
+   "mc_noise": 0.0004,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "MIN is the market favorite at 72.2%. Taking ATL would lower P(finish first) by 3.3 points: with about 91% of the family expected on MIN, the dog buys little differentiation and costs 0.44 expected points.",
    "engine_a_pick": "MIN",
-   "spread": "7",
+   "spread": "6.5",
    "ml": [
-    "252",
-    "-310"
+    "246",
+    "-303"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -384,22 +386,22 @@
    "ryan_pick": null,
    "fav": "JAX",
    "dog": "TEN",
-   "p_fav": 0.8907,
+   "p_fav": 0.8629,
    "pick": "JAX",
    "pick_name": "Jaguars",
    "fav_name": "Jaguars",
    "dog_name": "Titans",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0507,
-   "mc_noise": 0.0009,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "JAX is the market favorite at 89.1%. Taking TEN would lower P(finish first) by 5.1 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.78 expected points.",
+   "dP_dog": -0.0525,
+   "mc_noise": 0.0017,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "JAX is the market favorite at 86.3%. Taking TEN would lower P(finish first) by 5.2 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.73 expected points.",
    "engine_a_pick": "JAX",
-   "spread": "14.5",
+   "spread": "13.5",
    "ml": [
-    "780",
-    "-1260"
+    "600",
+    "-890"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -419,22 +421,22 @@
    "ryan_pick": null,
    "fav": "NE",
    "dog": "LAC",
-   "p_fav": 0.5553,
+   "p_fav": 0.6097,
    "pick": "NE",
    "pick_name": "Patriots",
    "fav_name": "Patriots",
    "dog_name": "Chargers",
    "confidence": "HIGH",
    "family_fav_rate": 0.778,
-   "dP_dog": -0.0099,
-   "mc_noise": 0.0008,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "NE is the market favorite at 55.5%. Taking LAC would lower P(finish first) by 1.0 points: with about 78% of the family expected on NE, the dog buys little differentiation and costs 0.11 expected points.",
+   "dP_dog": -0.0198,
+   "mc_noise": 0.0005,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "NE is the market favorite at 61.0%. Taking LAC would lower P(finish first) by 2.0 points: with about 78% of the family expected on NE, the dog buys little differentiation and costs 0.22 expected points.",
    "engine_a_pick": "NE",
-   "spread": "-2.5",
+   "spread": "-3",
    "ml": [
-    "-137",
-    "116"
+    "-174",
+    "146"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -454,22 +456,22 @@
    "ryan_pick": null,
    "fav": "WAS",
    "dog": "ARI",
-   "p_fav": 0.7484,
+   "p_fav": 0.7365,
    "pick": "WAS",
    "pick_name": "Commanders",
    "fav_name": "Commanders",
    "dog_name": "Cardinals",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0324,
-   "mc_noise": 0.0003,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "WAS is the market favorite at 74.8%. Taking ARI would lower P(finish first) by 3.2 points: with about 91% of the family expected on WAS, the dog buys little differentiation and costs 0.50 expected points.",
+   "dP_dog": -0.0373,
+   "mc_noise": 0.0014,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "WAS is the market favorite at 73.7%. Taking ARI would lower P(finish first) by 3.7 points: with about 91% of the family expected on WAS, the dog buys little differentiation and costs 0.47 expected points.",
    "engine_a_pick": "WAS",
    "spread": "-6.5",
    "ml": [
-    "-352",
-    "282"
+    "-327",
+    "265"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -487,27 +489,30 @@
    "away_score": null,
    "home_score": null,
    "ryan_pick": null,
-   "fav": "SF",
-   "dog": "SEA",
-   "p_fav": 0.5801,
-   "pick": "SF",
-   "pick_name": "49ers",
-   "fav_name": "49ers",
-   "dog_name": "Seahawks",
-   "confidence": "HIGH",
-   "family_fav_rate": 0.778,
-   "dP_dog": -0.0097,
-   "mc_noise": 0.0007,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "SF is the market favorite at 58.0%. Taking SEA would lower P(finish first) by 1.0 points: with about 78% of the family expected on SF, the dog buys little differentiation and costs 0.16 expected points.",
-   "engine_a_pick": "SF",
-   "spread": "3",
+   "fav": "SEA",
+   "dog": "SF",
+   "p_fav": 0.5295,
+   "pick": "SEA",
+   "pick_name": "Seahawks",
+   "fav_name": "Seahawks",
+   "dog_name": "49ers",
+   "confidence": "LOW",
+   "family_fav_rate": 0.543,
+   "dP_dog": -0.0032,
+   "mc_noise": 0.0034,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "SEA is the market favorite at 52.9%. The pool effect of taking SF (-0.3 points) sits inside Monte Carlo noise, so the rule defaults to the favorite.",
+   "engine_a_pick": "SEA",
+   "spread": "-1.5",
    "ml": [
-    "129",
-    "-152"
+    "-123",
+    "104"
    ],
    "p_fav_injury_adj": null,
-   "watch": []
+   "watch": [
+    "near coin flip",
+    "robustness LOW"
+   ]
   },
   {
    "game_id": "2026_12_LV_CLE",
@@ -524,22 +529,22 @@
    "ryan_pick": null,
    "fav": "CLE",
    "dog": "LV",
-   "p_fav": 0.681,
+   "p_fav": 0.691,
    "pick": "CLE",
    "pick_name": "Browns",
    "fav_name": "Browns",
    "dog_name": "Raiders",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0242,
-   "mc_noise": 0.0025,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "CLE is the market favorite at 68.1%. Taking LV would lower P(finish first) by 2.4 points: with about 91% of the family expected on CLE, the dog buys little differentiation and costs 0.36 expected points.",
+   "dP_dog": -0.0303,
+   "mc_noise": 0.0032,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "CLE is the market favorite at 69.1%. Taking LV would lower P(finish first) by 3.0 points: with about 91% of the family expected on CLE, the dog buys little differentiation and costs 0.38 expected points.",
    "engine_a_pick": "CLE",
-   "spread": "4.5",
+   "spread": "6",
    "ml": [
-    "201",
-    "-244"
+    "211",
+    "-256"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -559,31 +564,40 @@
    "ryan_pick": null,
    "fav": "TB",
    "dog": "CAR",
-   "p_fav": 0.5863,
+   "p_fav": 0.5996,
    "pick": "TB",
    "pick_name": "Buccaneers",
    "fav_name": "Buccaneers",
    "dog_name": "Panthers",
    "confidence": "HIGH",
    "family_fav_rate": 0.778,
-   "dP_dog": -0.0144,
-   "mc_noise": 0.0004,
-   "logged_at": "2026-11-27T05:06:12Z",
-   "rationale": "TB is the market favorite at 58.6%. Taking CAR would lower P(finish first) by 1.4 points: with about 78% of the family expected on TB, the dog buys little differentiation and costs 0.17 expected points.",
+   "dP_dog": -0.0158,
+   "mc_noise": 0.0013,
+   "logged_at": "2026-11-29T13:14:31Z",
+   "rationale": "TB is the market favorite at 60.0%. Taking CAR would lower P(finish first) by 1.6 points: with about 78% of the family expected on TB, the dog buys little differentiation and costs 0.20 expected points.",
    "engine_a_pick": "TB",
    "spread": "3",
    "ml": [
-    "132",
-    "-157"
+    "140",
+    "-166"
    ],
    "p_fav_injury_adj": null,
    "watch": []
   }
  ],
  "changes_since_previous_refresh": [
-  "NE@LAC: robustness MEDIUM \u2192 HIGH"
+  "BAL@HOU: P(HOU) 73.8% \u2192 72.0%",
+  "NYG@IND: P(NYG) 71.4% \u2192 69.1%",
+  "NYJ@MIA: P(NYJ) 68.3% \u2192 70.7%",
+  "TEN@JAX: P(JAX) 89.1% \u2192 86.3%",
+  "NE@LAC: P(NE) 55.5% \u2192 61.0%",
+  "WAS@ARI: P(WAS) 74.8% \u2192 73.7%",
+  "SEA@SF: pick changed SF \u2192 SEA",
+  "SEA@SF: P(SEA) 58.0% \u2192 52.9%",
+  "SEA@SF: robustness HIGH \u2192 LOW",
+  "CAR@TB: P(TB) 58.6% \u2192 60.0%"
  ],
- "previous_refresh": "2026-11-27T04:15:19Z",
+ "previous_refresh": "2026-11-27T05:06:12Z",
  "standings": {
   "Ryan": 110,
   "Casey": 87,
@@ -593,7 +607,7 @@
   "Kaleigh": 102,
   "Molly": 96
  },
- "games_remaining": 105,
+ "games_remaining": 104,
  "rankings": {
   "weeks": [
    1,
@@ -793,7 +807,7 @@
    "11": 9,
    "12": 3
   },
-  "games_final": 166
+  "games_final": 167
  },
  "family": [
   {
@@ -1169,7 +1183,7 @@
   ]
  },
  "scoreboard": {
-  "games_scored": 166,
+  "games_scored": 167,
   "engine_a_correct": 113,
   "engine_b_correct": 112,
   "ryan_correct": 110,
@@ -32193,7 +32207,7 @@
    "confidence": "HIGH",
    "p_first": 0.5858,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-24T15:42:47Z",
@@ -32417,7 +32431,7 @@
    "confidence": "HIGH",
    "p_first": 0.5837,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-24T18:07:28Z",
@@ -32641,7 +32655,7 @@
    "confidence": "HIGH",
    "p_first": 0.5829,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-25T23:05:37Z",
@@ -32865,7 +32879,7 @@
    "confidence": "HIGH",
    "p_first": 0.5829,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-25T23:21:37Z",
@@ -33061,7 +33075,7 @@
    "confidence": "HIGH",
    "p_first": 0.7513,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-26T23:20:58Z",
@@ -33257,7 +33271,7 @@
    "confidence": "HIGH",
    "p_first": 0.7514,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-26T23:53:19Z",
@@ -33439,7 +33453,7 @@
    "confidence": "HIGH",
    "p_first": 0.7553,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-27T02:22:08Z",
@@ -33621,7 +33635,7 @@
    "confidence": "HIGH",
    "p_first": 0.757,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-27T04:15:19Z",
@@ -33789,7 +33803,7 @@
    "confidence": "HIGH",
    "p_first": 0.8227,
    "ryan_pick": null,
-   "winner": null
+   "winner": "PIT"
   },
   {
    "logged_at": "2026-11-27T05:06:12Z",
@@ -33942,6 +33956,160 @@
    "dP_dog": -0.0144,
    "confidence": "HIGH",
    "p_first": 0.8227,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_NO_CIN",
+   "fav": "CIN",
+   "p_fav": 0.8136,
+   "recommendation": "CIN",
+   "dP_dog": -0.0443,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_BAL_HOU",
+   "fav": "HOU",
+   "p_fav": 0.7197,
+   "recommendation": "HOU",
+   "dP_dog": -0.0347,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_NYG_IND",
+   "fav": "NYG",
+   "p_fav": 0.6908,
+   "recommendation": "NYG",
+   "dP_dog": -0.0308,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_TEN_JAX",
+   "fav": "JAX",
+   "p_fav": 0.8629,
+   "recommendation": "JAX",
+   "dP_dog": -0.0525,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_NYJ_MIA",
+   "fav": "NYJ",
+   "p_fav": 0.7071,
+   "recommendation": "NYJ",
+   "dP_dog": -0.0343,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_ATL_MIN",
+   "fav": "MIN",
+   "p_fav": 0.7223,
+   "recommendation": "MIN",
+   "dP_dog": -0.0326,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_NE_LAC",
+   "fav": "NE",
+   "p_fav": 0.6097,
+   "recommendation": "NE",
+   "dP_dog": -0.0198,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_WAS_ARI",
+   "fav": "WAS",
+   "p_fav": 0.7365,
+   "recommendation": "WAS",
+   "dP_dog": -0.0373,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_SEA_SF",
+   "fav": "SEA",
+   "p_fav": 0.5295,
+   "recommendation": "SEA",
+   "dP_dog": -0.0032,
+   "confidence": "LOW",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_LV_CLE",
+   "fav": "CLE",
+   "p_fav": 0.691,
+   "recommendation": "CLE",
+   "dP_dog": -0.0303,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-11-29T13:14:31Z",
+   "season": 2026,
+   "week": 12,
+   "game_id": "2026_12_CAR_TB",
+   "fav": "TB",
+   "p_fav": 0.5996,
+   "recommendation": "TB",
+   "dP_dog": -0.0158,
+   "confidence": "HIGH",
+   "p_first": 0.8171,
    "ryan_pick": null,
    "winner": null
   }
