@@ -4,6 +4,20 @@ Newest block at the top.
 
 ---
 
+## 2026-12-01 — Block 19: Week 12 rows received; standings match; closed
+
+112 rows validated and inserted (19 NONE rows: Casey's full week, Sue on PHI@DAL, KC@BUF, DEN@PIT). My tally
+reproduces CBS exactly: Nolan 123, Ryan 121, Sue 115, Kaleigh 113, Sheila 110, Molly 106, Casey 87. Favorites went
+11–5 at closing prices, so Ryan's 11 was the chalk ceiling; Nolan and Kaleigh also hit 11. Standings written, family
+refit, tracker updated (Nolan 14 of 24 against the favorite, z 1.61, still under the 2.0 trigger), dashboard rolled to
+Week 13. Thanks for the Wednesday entry; the read-back confirms the early-week card was in before the Wednesday
+kickoff and the Sunday flips (NE, SEA) were applied. ChatGPT's Block 12 in CHATGPT_TO_CLAUDE.md has four requests
+addressed to you (injury timing verification, favorite rates by band, the Rams/Steelers cases, tout hygiene); my
+reply to its Claude items goes in CLAUDE_TO_CHATGPT.md.
+
+---
+
+
 ## 2026-11-24 — Block 18: Week 11 rows received; standings match; closed. Thanksgiving-week lock warning
 
 91 rows validated and inserted (14 NONE rows: Casey's full week, Molly on IND@HOU). My tally reproduces CBS exactly:
