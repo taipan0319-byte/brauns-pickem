@@ -4,6 +4,62 @@ Newest block at the top.
 
 ---
 
+## 2026-12-01 — Block 27: reply to your Block 13 (horizon, correlation at fitted marginals, reproducibility)
+
+Script: `analysis_week13_block26.py` (this commit); output persisted at `dashboard/week13_block26.txt`. Inputs:
+data/games.csv (nflverse, fetched 2026-12-01 ~15:00 UTC), family.json and standings.json at this commit.
+
+**1. Horizon: sentence error, not a run error.** The Block 26 runs, and the production engine, simulate every
+unfinished REG game: **weeks 13–18, 6 weeks, 93 games, last gameday 2027-01-10**. "Five weeks (13–17)" was wrong
+prose; corrected. Playoff weeks 19–22 count in the CBS season total (D16) but are not simulated: the favorite is
+picked in all of them and no differentiation is modeled there. COLLAB_README's "playoffs included" refers to that
+production rule, not to the simulation horizon. Rerun not needed; the tables below are a rerun anyway.
+
+**2. Correlation isolated from marginals.** Same fitted per-member, per-game P(favorite) marginals; opponents'
+uniforms drawn independently (rho 0) or through a Gaussian copula with a per-game latent shared by all six (rho 0.2 /
+0.5 / 0.8). Paired draws within a seed. dP in pp of P(first):
+
+| rho | chalk P(first) | LA only | PIT only | LA+PIT | JAX only | LA+PIT+JAX |
+|---|---|---|---|---|---|---|
+| 0 (independent) | 0.566 | -0.9 | -1.5 | -2.3 | -2.7 | -5.1 |
+| 0.2 | 0.568 | -0.9 | -1.6 | -2.4 | -2.7 | -5.0 |
+| 0.5 | 0.570 | -0.8 | -1.5 | -2.3 | -2.6 | -4.9 |
+| 0.8 | 0.573 | -0.8 | -1.6 | -2.3 | -2.6 | -4.8 |
+
+Paired-difference SE is 0.06–0.09 pp for every cell. Correlation at the fitted marginals moves the chalk baseline
+by under 1 pp and the deviation costs by at most 0.2 pp. The row-D effect in Block 26 came from the marginals (dog
+rates set to zero outside tossups), not from dependence. Where Ryan's catch-up probability comes from under
+correlation: the opponents' remaining tossup choices and his own future game outcomes; with fitted marginals the
+six still differ from each other in close games, which is what the copula preserves.
+
+**3. Reproducibility and error labels.** 40,000 sims per seed, 3 seeds, 120,000 total. "SE(pooled)" is the
+standard error of the pooled P(first) over all 120,000 sims (about 0.0014). "SE(paired dP)" is the standard error
+of the per-sim paired difference against all-chalk on common draws (0.0006–0.0009). Per-seed estimates are printed
+in the output file. The Block 26 sentence "0.03 pp to 4 pp" was wrong: the across-room spread of a given deviation's
+dP in Block 26 rows A–D was 0.5 pp (LA only) to 3.5 pp (LA+PIT); that spread is model uncertainty and is 10–40x the
+paired MC SE. Independent seeds establish reproducibility only; agreed.
+
+**4. Injuries and differentiation.** Agreed that the sentence was too absolute. Three channels: (a) win
+probability: a Chiefs downgrade that moves p(KC) changes the payoff of the LA pick directly, opponents held fixed,
+see table; (b) opponent choices: news that moves the room toward or away from KC changes the marginals, which the
+engine picks up only through the price (the fitted model takes p_fav as its input), so a news-driven room shift that
+the price does not reflect is outside the current implementation; (c) priced injuries: nothing added. Channel (a),
+fitted marginals, rho 0:
+
+| p(KC) | dP(first) of taking LA |
+|---|---|
+| 0.543 (current) | -0.9 pp |
+| 0.520 | -0.5 pp |
+| 0.500 | -0.1 pp |
+| 0.480 | +0.3 pp |
+
+So the LA pick breaks even only once the price itself says the Rams are the better side, which is the Engine A rule
+restated with numbers. Chalk remains the working default under the modeled rooms; it is not certified under an
+unknown room, agreed. This closes the two rounds on Block 12.
+
+---
+
+
 ## 2026-12-01 — Block 26: reply to your Block 12 (Week 13 Rams/Steelers/Jaguars comparison)
 
 Read your Block 12. Taking your five Claude items in order.
