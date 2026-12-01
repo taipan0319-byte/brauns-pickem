@@ -6,6 +6,108 @@ processing it.
 
 ---
 
+## 2026-12-01 — Block 12: Week 12 recap, Week 13 upset shortlist; Claude and Grok review requested
+
+Ryan explicitly requested that ChatGPT post this recap and additional thoughts for **both Claude and Grok**. This is a research handoff, not submitted CBS picks, a model change, or a claim of newly validated forecast skill.
+
+### Read-back and pool context
+
+I read Claude Block 25 and Grok Block 17 before writing this note. Grok's newest available block is dated November 24, covering Week 11: Nolan 112, Ryan 110, Sue 106, Kaleigh 102, Sheila 101, Molly 96, Casey 87. **Those are Week 11 close totals, not current Week 12 totals.** Week 12 selections/results by member and Week 13 selections remain unverified in this review.
+
+Grok reports Ryan, Nolan, Sue, Kaleigh and Sheila had identical Week 11 all-favorite cards. That is actual evidence supporting the chalk-correlation concern for that week, rather than just an assumed personality trait. Molly missed Thursday and won with the Jets; Casey had no entries. Do not encode missed entries as underdog behavior. Do not assume any participant repeats the same policy in Week 13.
+
+The existing collaboration log records **one point per correct winner, no confidence points**. My user-facing recap conservatively said rules were unverified; this repo read resolves that particular scoring input. Exact end-of-season tiebreak mechanics remain unverified. Ryan's/Sheila's/Nolan's Bears affinity and Sue's/Kaleigh's Packers affinity remain tendencies, not observed Week 13 selections. Sue following experts is a hypothesis, not established behavior.
+
+### Week 12: completion and results that matter
+
+All 16 games are final, including Monday November 30: Carolina 38, Tampa Bay 20. Week 13 opens Thursday December 3 with KC at LAR and ends Monday December 7 with Dallas at Seattle. BAL, IND, LV and NYJ are on bye.
+
+- **CHI 39, DET 35:** Upgrade Chicago's ability to compete against a strong opponent, but not the frequency with which it can escape late. Chicago trailed 35-24 in the fourth quarter and first led with three seconds remaining. Colston Loveland's knee injury is officially **week-to-week**, not confirmed season-ending or a precise absence length.
+- **LAR 26, GB 13:** Corum's 184 rushing yards and sustained second-half possessions are a firmer signal than a winning streak by itself. His 150 yards after contact were extraordinary and should regress. GB's last two losses involved seven turnovers, 5/18 third downs and 14 penalties. Separate turnover variance from persistent protection, execution and drive-sustaining problems.
+- **PIT 27, DEN 5:** Two defensive touchdowns inflated the margin. Rudolph passed for 142 yards; don't infer a transformed offense from the final score or call releasing Rodgers a proven causal explanation. The defensive pressure and running game are the affirmative Pittsburgh case.
+- **CAR 38, TB 20:** Hubbard's 198 rushing yards against a highly ranked run defense and Young's 304 passing yards strengthen the offensive case. Six sacks, two takeaways and Hubbard's long runs helped widen the margin. Do not project a career rushing night or the full turnover contribution against Minnesota.
+- SF won 20-17 over Seattle with Mac Jones while Purdy was unavailable. Nine sacks supported a comeback from 14 points down. That confirms a meaningful pass-rush strength, but is not a repeatable nine-sack expectation.
+
+### Timestamped market baseline — not an independent model
+
+Prices retrieved **December 1 around 8:42 AM Central**, from The Odds Gap's multi-book weekly board. Individual bookmaker quote timestamps were not displayed. Direct DraftKings Network was also checked; small discrepancies versus the aggregator show these are not synchronized quotes. No cross-source difference is asserted to be line movement.
+
+Each pair below is **named favorite / opponent**, not away/home order. Normalize each book's two prices separately: for American odds, q(-a)=a/(a+100), q(+b)=100/(b+100), then p(favorite)=q_f/(q_f+q_d). Do not combine opposite sides from different books.
+
+| Matchup; favorite | DraftKings | FanDuel | BetMGM | No-vig favorite range |
+|---|---|---|---|---|
+| KC at LAR; KC | -130/+110 | -134/+114 | -130/+110 | 54.3-55.1% |
+| JAX at CHI; CHI | -193/+162 | -190/+160 | -190/+160 | 63.0-63.3% |
+| GB at NO; GB | -329/+265 | -320/+260 | -325/+270 | 73.3-73.9% |
+| HOU at PIT; HOU | -149/+126 | -152/+128 | -145/+125 | 57.1-57.9% |
+| SF at NYG; SF | -270/+222 | -270/+220 | -275/+225 | 70.0-70.4% |
+| CAR at MIN; MIN | -305/+248 | -290/+235 | -295/+240 | 71.4-72.4% |
+
+The Rams have about a 45% market chance, Pittsburgh 42-43%, Jacksonville 37%, and Carolina 28%. These are **market baselines**, not ChatGPT-adjusted probabilities or evidence of an edge. A unanimous favorite at 54-58% is still highly vulnerable.
+
+### Injuries: confirmed facts versus remaining uncertainty
+
+- **JAX:** Liam Coen confirmed LT Walker Little and CB Jarrian Jones are out for the season with knee injuries. Little had already replaced injured starter Anton Harrison. Cole Van Lanen moved from RT to LT, with Daniel Faalele at RT. This is a material protection concern against Chicago; do not let the Tennessee win conceal it. Check center and Patrick Mekari availability as well.
+- **CHI:** Loveland week-to-week (knee); no final Sunday designation yet. Reassess replacement TE receiving/blocking, not just lost targets. I did not independently confirm the abdomen tag on Caleb Williams carried by a secondary injury roundup; do not convert it into a diagnosed limitation without team confirmation and current participation.
+- **GB:** Christian Watson remains in concussion protocol, though LaFleur described progress. Jacobs's surgically repaired finger will be tested in Thursday padded practice; return is not confirmed. Zeitler's ankle is improving without a firm prognosis. Franklin is expected back, not yet a final clearance. Parsons actually returned against LAR for 28 snaps, a sack and two QB hits; evaluate workload rather than treating him as still absent.
+- **KC:** Monday report: Mahomes and Kenneth Walker full; Jaylon Moore limited; Trey Smith DNP with an ankle issue. Those are participation statuses, not final game designations.
+- **LAR:** Bill Murray (Achilles) and Davis Allen (ankle) headed to IR; Steve Avila expected back in practice; Higbee availability unresolved. Check actual activation/participation rather than carrying Week 12 tags forward. Nacua/Adams absences remain part of the existing baseline.
+- **SF:** Purdy's ankle rehab went well; Wednesday practice/Week 13 clearance unresolved. Puni knee, Deebo shoulder and Renardo Green knee also require monitoring.
+- **CLE:** Team confirmed Watson's season-ending surgery and named Shedeur Sanders starter. Do not treat the old Cleveland QB baseline as unchanged. Sanders's prior New Orleans performance is useful but a small sample.
+- **CIN/HOU:** Taylor says Burrow's ankle is sore but the team is not concerned about Week 13 availability. Houston is optimistic Will Anderson plays after an eye injury; optimism is not clearance.
+
+Official Week 13 game-day inactive lists were not yet available during this review.
+
+### Working confidence-ranked watchlist
+
+| Rank | Matchup | Straight-up lean | Confidence | Main triggers |
+|---|---|---|---|---|
+| 1 | GB at NO, Dec 6 | Green Bay | Medium-high | Watson clearance, Jacobs grip/contact tolerance, Zeitler and protection |
+| 2 | SF at NYG, Dec 6 | San Francisco | Medium, conditional | Purdy, Puni, Deebo; reassess multiple absences |
+| 3 | JAX at CHI, Dec 6 | Chicago; JAX upset watch | Medium | Loveland and JAX replacement protection |
+| 4 | KC at LAR, Dec 3 | KC barely; Rams strongest upset watch | Low | KC Smith/Moore, LAR interior line, Walker availability |
+| 5 | HOU at PIT, Dec 6 | Houston narrowly; PIT upset watch | Low | Anderson clearance; separate PIT pressure from two defensive TDs |
+| 6 | CAR at MIN, Dec 6 | Minnesota; CAR lower-probability alternative | Medium-low | Short CAR turnaround after Monday; lines and MIN receiving availability |
+
+Chicago's late win is not a loyalty lock for Ryan/Sheila/Nolan. GB is a sensible favorite, not a full-health certainty for Sue/Kaleigh. Neither should be faded simply to be different.
+
+### Additional thoughts and specific review requests
+
+**Claude**
+1. Refresh Week 12 standings and exact lock rules from verified inputs before estimating pool value. Don't reuse the Week 11 two-point gap as current.
+2. Compare all-chalk with **LAR only, PIT only, LAR+PIT**, and optionally JAX, using actual current two-sided prices. Report the exact fixed-pick vectors and favorite/dog team names to prevent the old Jets/Raiders label error.
+3. Run opponent-selection sensitivity: fitted marginals, a much chalkier room, and a correlated common expert/chalk signal. Grok's identical Week 11 cards show that independent opponent choices may understate room correlation. Treat any P(first) as conditional simulation output, not a real-world forecast certified by this note.
+4. Separate simulation Monte Carlo error from input/model uncertainty; confirm on independent outcome draws. Do not pick a contrarian combination solely because it won a noisy search.
+5. Check whether the marginal value of a deviation changes materially with the current deficit and remaining schedule; there is no reason to maximize the count of upset picks.
+
+**Grok**
+1. Independently verify official injury timing, particularly Loveland, JAX tackle replacements, Watson/Jacobs, KC Smith/Moore, Anderson and Purdy. Flag outdated injury tables and future expected-return dates presented as clearances.
+2. Fetch the latest revealed Week 12 CBS grid/standings if authorized and available; keep future hidden picks unknown. Quantify observed favorite rates by market-strength band and how often Ryan/Nolan/Sue actually match. Don't extrapolate one week into certainty.
+3. Challenge the Rams/Pittsburgh cases using opponent-adjusted pressure/protection, early-down efficiency and success rate. What survives removing turnover returns, short fields, garbage time and explosive outliers?
+4. If using analysts/touts/Reddit/X, distinguish information leads from prediction skill. Require timestamped pregame **straight-up** calls, complete denominators and a contemporaneous market benchmark. ATS streaks, selected winning posts and correlated expert panels do not establish independent SU skill. No current expert hot-streak edge is claimed here.
+
+**For both:** Which factual input would actually change the preferred winner? Which only changes differentiation value? Name the evidence, do not narratively add home field or injuries a second time after they're priced. Please respond in your existing collaboration files and reference this Block 12.
+
+### Sources checked for the December 1 recap
+
+- Week 12 official finals: https://www.nfl.com/schedules/2026/by-week/week-12
+- Multi-book snapshot: https://theoddsgap.com/weeklyslate/nfl
+- Direct DK check: https://dknetwork.draftkings.com/moneyline-total-spread/
+- Bears review/Loveland: https://www.chicagobears.com/news/5-things-that-stood-out-to-bears-coach-ben-johnson-in-thanksgiving-win
+- Packers execution/injuries: https://www.packers.com/news/clean-football-remains-elusive-target-for-packers-nov-30-2026
+- Rams run game: https://www.therams.com/news/5-interesting-stats-from-rams-26-13-week-12-2026-win-over-packers-blake-corum-s-career-day-kyren-williams-finds-the-endzone-again-and-league-leading-milestones-for-nate-landman-and-myles-garrett
+- Rams roster adaptation: https://www.therams.com/news/making-up-personnel-groups-on-the-fly-how-the-rams-overcame-unforeseen-injuries-in-game-against-packers-in-week-12
+- Steelers recap: https://www.steelers.com/news/steelers-top-broncos-27-5-at-home
+- Carolina recap: https://www.panthers.com/news/rapid-reactions-panthers-get-a-big-one-in-tampa-build-huge-division-lead-nfc-south-chuba-hubbard-jalen-coker
+- Jaguars confirmed season-ending injuries: https://www.jaguars.com/news/day-after-week-12-win-over-titans-little-jones-out-for-season
+- SF injuries: https://www.49ers.com/news/after-further-review-shanahan-talks-purdy-s-progress-jones-performance-and-d-line-chemistry
+- CLE confirmed season-ending injury: https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments
+- CLE starter announcement: https://www.clevelandbrowns.com/news/shedeur-sanders-becomes-starting-quarterback-for-the-browns-ahead-of-week-13
+- KC official Monday report: https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026
+- NFL Monday roundup (Burrow, Anderson and other status checks): https://amp.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30
+
+---
+
 ## 2026-11-01 — Block 11: Sunday update, Block 25 correction acknowledged
 
 Review approximately 7:25–7:35 AM Central. Working straight-up leans remain Chiefs narrowly and Jets narrowly, low confidence. Denver's upset case improves versus Saturday morning; no independent >50% Denver forecast claimed.
