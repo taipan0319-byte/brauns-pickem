@@ -1,13 +1,13 @@
 {
  "season": 2026,
  "week": 13,
- "built_at": "2026-12-06T21:27:48Z",
- "picks_final_at": "2026-12-06T21:27:48Z",
+ "built_at": "2026-12-07T01:52:23Z",
+ "picks_final_at": "2026-12-07T01:52:23Z",
  "pick_contract": "games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite. Not renamed or restructured without notice in CLAUDE_TO_GROK.md.",
  "order_source": "kickoff time, then NFL schedule id (CBS within-slot order not recorded for this week)",
- "model_refreshed_at": "2026-12-06T21:27:48Z",
- "market_asof": "2026-12-06T21:27:47Z",
- "p_first": 0.9081,
+ "model_refreshed_at": "2026-12-07T01:52:23Z",
+ "market_asof": "2026-12-07T01:52:22Z",
+ "p_first": 0.9668,
  "games": [
   {
    "game_id": "2026_13_KC_LA",
@@ -132,9 +132,9 @@
    "weekday": "SUN",
    "kickoff_ct": "12:00 PM CT",
    "kickoff_iso": "2026-12-06T12:00:00-05:00",
-   "result": null,
-   "away_score": null,
-   "home_score": null,
+   "result": 17.0,
+   "away_score": "10",
+   "home_score": "27",
    "ryan_pick": null,
    "fav": "CIN",
    "dog": "CLE",
@@ -156,7 +156,9 @@
     "280"
    ],
    "p_fav_injury_adj": null,
-   "watch": []
+   "watch": [],
+   "winner": "CLE",
+   "pick_correct": false
   },
   {
    "game_id": "2026_13_GB_NO",
@@ -315,9 +317,9 @@
    "weekday": "SUN",
    "kickoff_ct": "3:05 PM CT",
    "kickoff_iso": "2026-12-06T15:05:00-05:00",
-   "result": null,
-   "away_score": null,
-   "home_score": null,
+   "result": 1.0,
+   "away_score": "38",
+   "home_score": "39",
    "ryan_pick": null,
    "fav": "PHI",
    "dog": "ARI",
@@ -339,7 +341,9 @@
     "174"
    ],
    "p_fav_injury_adj": null,
-   "watch": []
+   "watch": [],
+   "winner": "ARI",
+   "pick_correct": false
   },
   {
    "game_id": "2026_13_MIA_DEN",
@@ -350,9 +354,9 @@
    "weekday": "SUN",
    "kickoff_ct": "3:05 PM CT",
    "kickoff_iso": "2026-12-06T15:05:00-05:00",
-   "result": null,
-   "away_score": null,
-   "home_score": null,
+   "result": 31.0,
+   "away_score": "10",
+   "home_score": "41",
    "ryan_pick": null,
    "fav": "DEN",
    "dog": "MIA",
@@ -374,7 +378,9 @@
     "-1940"
    ],
    "p_fav_injury_adj": null,
-   "watch": []
+   "watch": [],
+   "winner": "DEN",
+   "pick_correct": true
   },
   {
    "game_id": "2026_13_CAR_MIN",
@@ -385,9 +391,9 @@
    "weekday": "SUN",
    "kickoff_ct": "3:25 PM CT",
    "kickoff_iso": "2026-12-06T15:25:00-05:00",
-   "result": null,
-   "away_score": null,
-   "home_score": null,
+   "result": 13.0,
+   "away_score": "17",
+   "home_score": "30",
    "ryan_pick": null,
    "fav": "MIN",
    "dog": "CAR",
@@ -409,7 +415,9 @@
     "-293"
    ],
    "p_fav_injury_adj": null,
-   "watch": []
+   "watch": [],
+   "winner": "MIN",
+   "pick_correct": true
   },
   {
    "game_id": "2026_13_BUF_NE",
@@ -420,9 +428,9 @@
    "weekday": "SUN",
    "kickoff_ct": "3:25 PM CT",
    "kickoff_iso": "2026-12-06T15:25:00-05:00",
-   "result": null,
-   "away_score": null,
-   "home_score": null,
+   "result": 2.0,
+   "away_score": "24",
+   "home_score": "26",
    "ryan_pick": null,
    "fav": "BUF",
    "dog": "NE",
@@ -444,7 +452,9 @@
     "358"
    ],
    "p_fav_injury_adj": null,
-   "watch": []
+   "watch": [],
+   "winner": "NE",
+   "pick_correct": false
   },
   {
    "game_id": "2026_13_HOU_PIT",
@@ -475,8 +485,8 @@
    "engine_a_pick": "HOU",
    "spread": "-2.5",
    "ml": [
-    "-131",
-    "111"
+    "-130",
+    "110"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -496,29 +506,29 @@
    "ryan_pick": null,
    "fav": "SEA",
    "dog": "DAL",
-   "p_fav": 0.7368,
+   "p_fav": 0.7375,
    "pick": "SEA",
    "pick_name": "Seahawks",
    "fav_name": "Seahawks",
    "dog_name": "Cowboys",
    "confidence": "HIGH",
    "family_fav_rate": 0.913,
-   "dP_dog": -0.0231,
-   "mc_noise": 0.0013,
-   "logged_at": "2026-12-06T21:27:48Z",
-   "rationale": "SEA is the market favorite at 73.7%. Taking DAL would lower P(finish first) by 2.3 points: with about 91% of the family expected on SEA, the dog buys little differentiation and costs 0.47 expected points.",
+   "dP_dog": -0.0138,
+   "mc_noise": 0.0004,
+   "logged_at": "2026-12-07T01:52:23Z",
+   "rationale": "SEA is the market favorite at 73.8%. Taking DAL would lower P(finish first) by 1.4 points: with about 91% of the family expected on SEA, the dog buys little differentiation and costs 0.48 expected points.",
    "engine_a_pick": "SEA",
    "spread": "7",
    "ml": [
-    "265",
-    "-329"
+    "266",
+    "-330"
    ],
    "p_fav_injury_adj": null,
    "watch": []
   }
  ],
  "changes_since_previous_refresh": [],
- "previous_refresh": "2026-12-06T20:52:20Z",
+ "previous_refresh": "2026-12-06T21:27:48Z",
  "standings": {
   "Ryan": 121,
   "Casey": 87,
@@ -528,7 +538,7 @@
   "Kaleigh": 113,
   "Molly": 106
  },
- "games_remaining": 86,
+ "games_remaining": 81,
  "rankings": {
   "weeks": [
    1,
@@ -721,7 +731,7 @@
    "10": 9,
    "11": 9,
    "12": 11,
-   "13": 5
+   "13": 7
   },
   "engine_b": {
    "1": 12,
@@ -736,9 +746,9 @@
    "10": 9,
    "11": 9,
    "12": 11,
-   "13": 5
+   "13": 7
   },
-  "games_final": 185
+  "games_final": 190
  },
  "family": [
   {
@@ -1114,9 +1124,9 @@
   ]
  },
  "scoreboard": {
-  "games_scored": 185,
-  "engine_a_correct": 126,
-  "engine_b_correct": 125,
+  "games_scored": 190,
+  "engine_a_correct": 128,
+  "engine_b_correct": 127,
   "ryan_correct": 121,
   "ryan_entered": 178,
   "engine_b_value": -1
@@ -34840,7 +34850,7 @@
    "confidence": "HIGH",
    "p_first": 0.5635,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-01T09:02:51Z",
@@ -34910,7 +34920,7 @@
    "confidence": "HIGH",
    "p_first": 0.5635,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-01T09:02:51Z",
@@ -34924,7 +34934,7 @@
    "confidence": "HIGH",
    "p_first": 0.5635,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-01T09:02:51Z",
@@ -34938,7 +34948,7 @@
    "confidence": "HIGH",
    "p_first": 0.5635,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-01T09:02:51Z",
@@ -34952,7 +34962,7 @@
    "confidence": "HIGH",
    "p_first": 0.5635,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-01T09:02:51Z",
@@ -35036,7 +35046,7 @@
    "confidence": "HIGH",
    "p_first": 0.567,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-01T15:02:55Z",
@@ -35106,7 +35116,7 @@
    "confidence": "HIGH",
    "p_first": 0.567,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-01T15:02:55Z",
@@ -35120,7 +35130,7 @@
    "confidence": "HIGH",
    "p_first": 0.567,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-01T15:02:55Z",
@@ -35134,7 +35144,7 @@
    "confidence": "HIGH",
    "p_first": 0.567,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-01T15:02:55Z",
@@ -35148,7 +35158,7 @@
    "confidence": "HIGH",
    "p_first": 0.567,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-01T15:02:55Z",
@@ -35232,7 +35242,7 @@
    "confidence": "HIGH",
    "p_first": 0.5671,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-01T15:43:53Z",
@@ -35302,7 +35312,7 @@
    "confidence": "HIGH",
    "p_first": 0.5671,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-01T15:43:53Z",
@@ -35316,7 +35326,7 @@
    "confidence": "HIGH",
    "p_first": 0.5671,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-01T15:43:53Z",
@@ -35330,7 +35340,7 @@
    "confidence": "HIGH",
    "p_first": 0.5671,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-01T15:43:53Z",
@@ -35344,7 +35354,7 @@
    "confidence": "HIGH",
    "p_first": 0.5671,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-01T15:43:53Z",
@@ -35428,7 +35438,7 @@
    "confidence": "HIGH",
    "p_first": 0.5628,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-02T03:20:55Z",
@@ -35498,7 +35508,7 @@
    "confidence": "HIGH",
    "p_first": 0.5628,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-02T03:20:55Z",
@@ -35512,7 +35522,7 @@
    "confidence": "HIGH",
    "p_first": 0.5628,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-02T03:20:55Z",
@@ -35526,7 +35536,7 @@
    "confidence": "HIGH",
    "p_first": 0.5628,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-02T03:20:55Z",
@@ -35540,7 +35550,7 @@
    "confidence": "HIGH",
    "p_first": 0.5628,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-02T03:20:55Z",
@@ -35624,7 +35634,7 @@
    "confidence": "HIGH",
    "p_first": 0.5642,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-03T23:21:18Z",
@@ -35694,7 +35704,7 @@
    "confidence": "HIGH",
    "p_first": 0.5642,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-03T23:21:18Z",
@@ -35708,7 +35718,7 @@
    "confidence": "HIGH",
    "p_first": 0.5642,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-03T23:21:18Z",
@@ -35722,7 +35732,7 @@
    "confidence": "HIGH",
    "p_first": 0.5642,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-03T23:21:18Z",
@@ -35736,7 +35746,7 @@
    "confidence": "HIGH",
    "p_first": 0.5642,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-03T23:21:18Z",
@@ -35820,7 +35830,7 @@
    "confidence": "HIGH",
    "p_first": 0.5646,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-03T23:58:42Z",
@@ -35890,7 +35900,7 @@
    "confidence": "HIGH",
    "p_first": 0.5646,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-03T23:58:42Z",
@@ -35904,7 +35914,7 @@
    "confidence": "HIGH",
    "p_first": 0.5646,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-03T23:58:42Z",
@@ -35918,7 +35928,7 @@
    "confidence": "HIGH",
    "p_first": 0.5646,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-03T23:58:42Z",
@@ -35932,7 +35942,7 @@
    "confidence": "HIGH",
    "p_first": 0.5646,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-03T23:58:42Z",
@@ -36002,7 +36012,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-04T09:58:54Z",
@@ -36072,7 +36082,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-04T09:58:54Z",
@@ -36086,7 +36096,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-04T09:58:54Z",
@@ -36100,7 +36110,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-04T09:58:54Z",
@@ -36114,7 +36124,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-04T09:58:54Z",
@@ -36184,7 +36194,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-04T11:03:18Z",
@@ -36254,7 +36264,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-04T11:03:18Z",
@@ -36268,7 +36278,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-04T11:03:18Z",
@@ -36282,7 +36292,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-04T11:03:18Z",
@@ -36296,7 +36306,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-04T11:03:18Z",
@@ -36366,7 +36376,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-04T11:34:00Z",
@@ -36436,7 +36446,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-04T11:34:00Z",
@@ -36450,7 +36460,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-04T11:34:00Z",
@@ -36464,7 +36474,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-04T11:34:00Z",
@@ -36478,7 +36488,7 @@
    "confidence": "HIGH",
    "p_first": 0.5535,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-04T11:34:00Z",
@@ -36548,7 +36558,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-06T13:14:04Z",
@@ -36618,7 +36628,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-06T13:14:04Z",
@@ -36632,7 +36642,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-06T13:14:04Z",
@@ -36646,7 +36656,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-06T13:14:04Z",
@@ -36660,7 +36670,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-06T13:14:04Z",
@@ -36730,7 +36740,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-06T13:31:22Z",
@@ -36800,7 +36810,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-06T13:31:22Z",
@@ -36814,7 +36824,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-06T13:31:22Z",
@@ -36828,7 +36838,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-06T13:31:22Z",
@@ -36842,7 +36852,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-06T13:31:22Z",
@@ -36912,7 +36922,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-06T14:08:56Z",
@@ -36982,7 +36992,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-06T14:08:56Z",
@@ -36996,7 +37006,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-06T14:08:56Z",
@@ -37010,7 +37020,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-06T14:08:56Z",
@@ -37024,7 +37034,7 @@
    "confidence": "HIGH",
    "p_first": 0.5547,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-06T14:08:56Z",
@@ -37094,7 +37104,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-06T19:24:31Z",
@@ -37164,7 +37174,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-06T19:24:31Z",
@@ -37178,7 +37188,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-06T19:24:31Z",
@@ -37192,7 +37202,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-06T19:24:31Z",
@@ -37206,7 +37216,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-06T19:24:31Z",
@@ -37276,7 +37286,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-06T20:52:20Z",
@@ -37346,7 +37356,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-06T20:52:20Z",
@@ -37360,7 +37370,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-06T20:52:20Z",
@@ -37374,7 +37384,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-06T20:52:20Z",
@@ -37388,7 +37398,7 @@
    "confidence": "LOCKED",
    "p_first": 0.5613,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-06T20:52:20Z",
@@ -37430,7 +37440,7 @@
    "confidence": "LOCKED",
    "p_first": 0.9081,
    "ryan_pick": null,
-   "winner": null
+   "winner": "CLE"
   },
   {
    "logged_at": "2026-12-06T21:27:48Z",
@@ -37444,7 +37454,7 @@
    "confidence": "LOCKED",
    "p_first": 0.9081,
    "ryan_pick": null,
-   "winner": null
+   "winner": "ARI"
   },
   {
    "logged_at": "2026-12-06T21:27:48Z",
@@ -37458,7 +37468,7 @@
    "confidence": "LOCKED",
    "p_first": 0.9081,
    "ryan_pick": null,
-   "winner": null
+   "winner": "DEN"
   },
   {
    "logged_at": "2026-12-06T21:27:48Z",
@@ -37472,7 +37482,7 @@
    "confidence": "LOCKED",
    "p_first": 0.9081,
    "ryan_pick": null,
-   "winner": null
+   "winner": "MIN"
   },
   {
    "logged_at": "2026-12-06T21:27:48Z",
@@ -37486,7 +37496,7 @@
    "confidence": "LOCKED",
    "p_first": 0.9081,
    "ryan_pick": null,
-   "winner": null
+   "winner": "NE"
   },
   {
    "logged_at": "2026-12-06T21:27:48Z",
@@ -37513,6 +37523,34 @@
    "dP_dog": -0.0231,
    "confidence": "HIGH",
    "p_first": 0.9081,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-07T01:52:23Z",
+   "season": 2026,
+   "week": 13,
+   "game_id": "2026_13_HOU_PIT",
+   "fav": "HOU",
+   "p_fav": 0.5427,
+   "recommendation": "HOU",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.9668,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-07T01:52:23Z",
+   "season": 2026,
+   "week": 13,
+   "game_id": "2026_13_DAL_SEA",
+   "fav": "SEA",
+   "p_fav": 0.7375,
+   "recommendation": "SEA",
+   "dP_dog": -0.0138,
+   "confidence": "HIGH",
+   "p_first": 0.9668,
    "ryan_pick": null,
    "winner": null
   }
