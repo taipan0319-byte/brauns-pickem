@@ -31,12 +31,12 @@
  {
   "name": "Sue",
   "dog_rate": {
-   "tossup": 0.428,
-   "close": 0.142,
-   "other": 0.029
+   "tossup": 0.432,
+   "close": 0.139,
+   "other": 0.026
   },
   "bias_team": "GB",
-  "bias_strength": 0.714,
+  "bias_strength": 0.727,
   "prior_dog_rate": {
    "tossup": 0.283,
    "close": 0.174,
@@ -44,33 +44,33 @@
   },
   "observed": {
    "tossup": [
-    20,
-    10
+    22,
+    11
    ],
    "close": [
-    50,
+    51,
     7
    ],
    "other": [
-    105,
+    116,
     3
    ]
   },
   "bias_observed": [
-   11,
-   11,
-   5.64
+   12,
+   12,
+   6.61
   ]
  },
  {
   "name": "Nolan",
   "dog_rate": {
-   "tossup": 0.412,
-   "close": 0.204,
-   "other": 0.056
+   "tossup": 0.418,
+   "close": 0.2,
+   "other": 0.067
   },
   "bias_team": "CHI",
-  "bias_strength": 0.714,
+  "bias_strength": 0.727,
   "prior_dog_rate": {
    "tossup": 0.437,
    "close": 0.269,
@@ -78,33 +78,33 @@
   },
   "observed": {
    "tossup": [
-    20,
-    8
+    22,
+    9
    ],
    "close": [
-    50,
+    51,
     10
    ],
    "other": [
-    106,
-    6
+    117,
+    8
    ]
   },
   "bias_observed": [
-   11,
-   11,
-   7.27
+   12,
+   12,
+   8.0
   ]
  },
  {
   "name": "Sheila",
   "dog_rate": {
-   "tossup": 0.342,
-   "close": 0.182,
-   "other": 0.089
+   "tossup": 0.382,
+   "close": 0.179,
+   "other": 0.081
   },
   "bias_team": "CHI",
-  "bias_strength": 0.409,
+  "bias_strength": 0.429,
   "prior_dog_rate": {
    "tossup": 0.361,
    "close": 0.222,
@@ -112,33 +112,33 @@
   },
   "observed": {
    "tossup": [
-    21,
-    7
+    23,
+    9
    ],
    "close": [
-    50,
+    51,
     9
    ],
    "other": [
-    107,
+    118,
     10
    ]
   },
   "bias_observed": [
-   11,
-   9,
-   7.57
+   12,
+   10,
+   8.35
   ]
  },
  {
   "name": "Kaleigh",
   "dog_rate": {
    "tossup": 0.505,
-   "close": 0.313,
-   "other": 0.152
+   "close": 0.326,
+   "other": 0.146
   },
   "bias_team": "GB",
-  "bias_strength": 0.714,
+  "bias_strength": 0.727,
   "prior_dog_rate": {
    "tossup": 0.516,
    "close": 0.318,
@@ -146,30 +146,30 @@
   },
   "observed": {
    "tossup": [
-    20,
-    10
+    22,
+    11
    ],
    "close": [
-    48,
-    15
+    49,
+    16
    ],
    "other": [
-    106,
-    17
+    117,
+    18
    ]
   },
   "bias_observed": [
-   11,
-   11,
-   6.17
+   12,
+   12,
+   7.11
   ]
  },
  {
   "name": "Molly",
   "dog_rate": {
-   "tossup": 0.581,
-   "close": 0.335,
-   "other": 0.107
+   "tossup": 0.545,
+   "close": 0.329,
+   "other": 0.122
   },
   "bias_team": null,
   "bias_strength": 0.0,
@@ -180,16 +180,16 @@
   },
   "observed": {
    "tossup": [
-    21,
+    23,
     9
    ],
    "close": [
-    51,
+    52,
     16
    ],
    "other": [
-    105,
-    11
+    116,
+    14
    ]
   }
  }
