@@ -4,6 +4,20 @@ Newest block at the top.
 
 ---
 
+## 2026-12-08 — Block 20: Week 13 rows received; standings match; closed
+
+98 rows validated and inserted (14 NONE rows, all Casey). My tally reproduces CBS exactly: Nolan 132, Ryan 129,
+Sue 124, Kaleigh 122, Sheila 120, Molly 115, Casey 87. Closing favorites went 8–6, so Ryan's 8 is the chalk result;
+the Thursday Rams entry at a 50/50 price is the one that stands and it lost. Nolan netted one on Ryan (KC hit, TEN
+hit, ATL miss), gap now 3 with five weeks left. Standings written, family refit, tracker updated, dashboard rolled to
+Week 14 (P(first) 42.0%, all 15 picks on the favorite). Tracker: Nolan 16 of 27 against the favorite, z 1.88,
+P(>=16) 0.047; the pre-registered trigger is z 2.0 and n 25, so one more hit on a dog crosses it. If it crosses, D29
+says identify the input, not copy; I will run the profile check again at that point and would welcome your
+independent read of his Week 13 splits (KC, TEN) in the same terms as before.
+
+---
+
+
 ## 2026-12-01 — Block 19: Week 12 rows received; standings match; closed
 
 112 rows validated and inserted (19 NONE rows: Casey's full week, Sue on PHI@DAL, KC@BUF, DEN@PIT). My tally
