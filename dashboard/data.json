@@ -1,13 +1,13 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-08T06:31:52Z",
- "picks_final_at": "2026-12-08T06:31:52Z",
+ "built_at": "2026-12-08T15:42:09Z",
+ "picks_final_at": "2026-12-08T15:42:09Z",
  "pick_contract": "games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite. Not renamed or restructured without notice in CLAUDE_TO_GROK.md.",
  "order_source": "kickoff time, then NFL schedule id (CBS within-slot order not recorded for this week)",
- "model_refreshed_at": "2026-12-08T06:31:52Z",
- "market_asof": "2026-12-08T06:31:51Z",
- "p_first": 0.5238,
+ "model_refreshed_at": "2026-12-08T15:42:09Z",
+ "market_asof": "2026-12-08T15:42:08Z",
+ "p_first": 0.42,
  "games": [
   {
    "game_id": "2026_14_MIN_NE",
@@ -24,22 +24,22 @@
    "ryan_pick": null,
    "fav": "MIN",
    "dog": "NE",
-   "p_fav": 0.683,
+   "p_fav": 0.6755,
    "pick": "MIN",
    "pick_name": "Vikings",
    "fav_name": "Vikings",
    "dog_name": "Patriots",
    "confidence": "HIGH",
-   "family_fav_rate": 0.913,
-   "dP_dog": -0.0357,
-   "mc_noise": 0.0011,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "MIN is the market favorite at 68.3%. Taking NE would lower P(finish first) by 3.6 points: with about 91% of the family expected on MIN, the dog buys little differentiation and costs 0.37 expected points.",
+   "family_fav_rate": 0.912,
+   "dP_dog": -0.0348,
+   "mc_noise": 0.0004,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "MIN is the market favorite at 67.5%. Taking NE would lower P(finish first) by 3.5 points: with about 91% of the family expected on MIN, the dog buys little differentiation and costs 0.35 expected points.",
    "engine_a_pick": "MIN",
    "spread": "-5.5",
    "ml": [
-    "-246",
-    "203"
+    "-237",
+    "196"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -64,12 +64,12 @@
    "pick_name": "Ravens",
    "fav_name": "Ravens",
    "dog_name": "Buccaneers",
-   "confidence": "MEDIUM",
-   "family_fav_rate": 0.552,
-   "dP_dog": -0.0084,
-   "mc_noise": 0.0033,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "BAL is the market favorite at 54.8%. Taking TB would lower P(finish first) by 0.8 points: with about 55% of the family expected on BAL, the dog buys little differentiation and costs 0.09 expected points.",
+   "confidence": "HIGH",
+   "family_fav_rate": 0.549,
+   "dP_dog": -0.0097,
+   "mc_noise": 0.003,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "BAL is the market favorite at 54.8%. Taking TB would lower P(finish first) by 1.0 points: with about 55% of the family expected on BAL, the dog buys little differentiation and costs 0.09 expected points.",
    "engine_a_pick": "BAL",
    "spread": "2.5",
    "ml": [
@@ -78,8 +78,7 @@
    ],
    "p_fav_injury_adj": null,
    "watch": [
-    "near coin flip",
-    "robustness MEDIUM"
+    "near coin flip"
    ]
   },
   {
@@ -97,22 +96,22 @@
    "ryan_pick": null,
    "fav": "CAR",
    "dog": "NO",
-   "p_fav": 0.6798,
+   "p_fav": 0.6861,
    "pick": "CAR",
    "pick_name": "Panthers",
    "fav_name": "Panthers",
    "dog_name": "Saints",
    "confidence": "HIGH",
-   "family_fav_rate": 0.913,
-   "dP_dog": -0.0349,
-   "mc_noise": 0.0006,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "CAR is the market favorite at 68.0%. Taking NO would lower P(finish first) by 3.5 points: with about 91% of the family expected on CAR, the dog buys little differentiation and costs 0.36 expected points.",
+   "family_fav_rate": 0.912,
+   "dP_dog": -0.0331,
+   "mc_noise": 0.0043,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "CAR is the market favorite at 68.6%. Taking NO would lower P(finish first) by 3.3 points: with about 91% of the family expected on CAR, the dog buys little differentiation and costs 0.37 expected points.",
    "engine_a_pick": "CAR",
    "spread": "5.5",
    "ml": [
-    "200",
-    "-242"
+    "206",
+    "-250"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -132,22 +131,22 @@
    "ryan_pick": null,
    "fav": "CLE",
    "dog": "ATL",
-   "p_fav": 0.6641,
+   "p_fav": 0.6594,
    "pick": "CLE",
    "pick_name": "Browns",
    "fav_name": "Browns",
    "dog_name": "Falcons",
    "confidence": "HIGH",
-   "family_fav_rate": 0.913,
-   "dP_dog": -0.0305,
-   "mc_noise": 0.0008,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "CLE is the market favorite at 66.4%. Taking ATL would lower P(finish first) by 3.0 points: with about 91% of the family expected on CLE, the dog buys little differentiation and costs 0.33 expected points.",
+   "family_fav_rate": 0.912,
+   "dP_dog": -0.0283,
+   "mc_noise": 0.003,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "CLE is the market favorite at 65.9%. Taking ATL would lower P(finish first) by 2.8 points: with about 91% of the family expected on CLE, the dog buys little differentiation and costs 0.32 expected points.",
    "engine_a_pick": "CLE",
    "spread": "4.5",
    "ml": [
-    "186",
-    "-224"
+    "182",
+    "-219"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -167,22 +166,22 @@
    "ryan_pick": null,
    "fav": "DET",
    "dog": "TEN",
-   "p_fav": 0.7985,
+   "p_fav": 0.799,
    "pick": "DET",
    "pick_name": "Lions",
    "fav_name": "Lions",
    "dog_name": "Titans",
    "confidence": "HIGH",
-   "family_fav_rate": 0.913,
-   "dP_dog": -0.0618,
-   "mc_noise": 0.002,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "DET is the market favorite at 79.8%. Taking TEN would lower P(finish first) by 6.2 points: with about 91% of the family expected on DET, the dog buys little differentiation and costs 0.60 expected points.",
+   "family_fav_rate": 0.912,
+   "dP_dog": -0.058,
+   "mc_noise": 0.0005,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "DET is the market favorite at 79.9%. Taking TEN would lower P(finish first) by 5.8 points: with about 91% of the family expected on DET, the dog buys little differentiation and costs 0.60 expected points.",
    "engine_a_pick": "DET",
    "spread": "8.5",
    "ml": [
-    "377",
-    "-491"
+    "378",
+    "-493"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -202,22 +201,22 @@
    "ryan_pick": null,
    "fav": "CHI",
    "dog": "MIA",
-   "p_fav": 0.9102,
+   "p_fav": 0.9249,
    "pick": "CHI",
    "pick_name": "Bears",
    "fav_name": "Bears",
    "dog_name": "Dolphins",
    "confidence": "HIGH",
    "family_fav_rate": 0.926,
-   "dP_dog": -0.0832,
-   "mc_noise": 0.0014,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "CHI is the market favorite at 91.0%. Taking MIA would lower P(finish first) by 8.3 points: with about 93% of the family expected on CHI, the dog buys little differentiation and costs 0.82 expected points.",
+   "dP_dog": -0.0847,
+   "mc_noise": 0.001,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "CHI is the market favorite at 92.5%. Taking MIA would lower P(finish first) by 8.5 points: with about 93% of the family expected on CHI, the dog buys little differentiation and costs 0.85 expected points.",
    "engine_a_pick": "CHI",
    "spread": "-16.5",
    "ml": [
-    "-1780",
-    "970"
+    "-2500",
+    "1180"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -237,22 +236,22 @@
    "ryan_pick": null,
    "fav": "DEN",
    "dog": "NYJ",
-   "p_fav": 0.6068,
+   "p_fav": 0.6092,
    "pick": "DEN",
    "pick_name": "Broncos",
    "fav_name": "Broncos",
    "dog_name": "Jets",
    "confidence": "HIGH",
-   "family_fav_rate": 0.772,
-   "dP_dog": -0.0208,
-   "mc_noise": 0.0013,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "DEN is the market favorite at 60.7%. Taking NYJ would lower P(finish first) by 2.1 points: with about 77% of the family expected on DEN, the dog buys little differentiation and costs 0.21 expected points.",
+   "family_fav_rate": 0.773,
+   "dP_dog": -0.0203,
+   "mc_noise": 0.0014,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "DEN is the market favorite at 60.9%. Taking NYJ would lower P(finish first) by 2.0 points: with about 77% of the family expected on DEN, the dog buys little differentiation and costs 0.22 expected points.",
    "engine_a_pick": "DEN",
    "spread": "-3",
    "ml": [
-    "-172",
-    "144"
+    "-173",
+    "146"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -272,21 +271,21 @@
    "ryan_pick": null,
    "fav": "PHI",
    "dog": "IND",
-   "p_fav": 0.5874,
+   "p_fav": 0.5863,
    "pick": "PHI",
    "pick_name": "Eagles",
    "fav_name": "Eagles",
    "dog_name": "Colts",
    "confidence": "HIGH",
-   "family_fav_rate": 0.772,
-   "dP_dog": -0.0149,
-   "mc_noise": 0.0036,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "PHI is the market favorite at 58.7%. Taking IND would lower P(finish first) by 1.5 points: with about 77% of the family expected on PHI, the dog buys little differentiation and costs 0.17 expected points.",
+   "family_fav_rate": 0.773,
+   "dP_dog": -0.0146,
+   "mc_noise": 0.0008,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "PHI is the market favorite at 58.6%. Taking IND would lower P(finish first) by 1.5 points: with about 77% of the family expected on PHI, the dog buys little differentiation and costs 0.17 expected points.",
    "engine_a_pick": "PHI",
    "spread": "3",
    "ml": [
-    "133",
+    "132",
     "-157"
    ],
    "p_fav_injury_adj": null,
@@ -307,22 +306,22 @@
    "ryan_pick": null,
    "fav": "HOU",
    "dog": "WAS",
-   "p_fav": 0.5617,
+   "p_fav": 0.5678,
    "pick": "HOU",
    "pick_name": "Texans",
    "fav_name": "Texans",
    "dog_name": "Commanders",
    "confidence": "HIGH",
-   "family_fav_rate": 0.772,
-   "dP_dog": -0.0126,
-   "mc_noise": 0.0033,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "HOU is the market favorite at 56.2%. Taking WAS would lower P(finish first) by 1.3 points: with about 77% of the family expected on HOU, the dog buys little differentiation and costs 0.12 expected points.",
+   "family_fav_rate": 0.773,
+   "dP_dog": -0.0156,
+   "mc_noise": 0.0015,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "HOU is the market favorite at 56.8%. Taking WAS would lower P(finish first) by 1.6 points: with about 77% of the family expected on HOU, the dog buys little differentiation and costs 0.14 expected points.",
    "engine_a_pick": "HOU",
    "spread": "-2.5",
    "ml": [
-    "-141",
-    "119"
+    "-145",
+    "122"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -342,22 +341,22 @@
    "ryan_pick": null,
    "fav": "KC",
    "dog": "CIN",
-   "p_fav": 0.5707,
+   "p_fav": 0.5653,
    "pick": "KC",
    "pick_name": "Chiefs",
    "fav_name": "Chiefs",
    "dog_name": "Bengals",
    "confidence": "HIGH",
-   "family_fav_rate": 0.772,
-   "dP_dog": -0.0136,
-   "mc_noise": 0.0024,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "KC is the market favorite at 57.1%. Taking CIN would lower P(finish first) by 1.4 points: with about 77% of the family expected on KC, the dog buys little differentiation and costs 0.14 expected points.",
+   "family_fav_rate": 0.773,
+   "dP_dog": -0.0132,
+   "mc_noise": 0.0016,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "KC is the market favorite at 56.5%. Taking CIN would lower P(finish first) by 1.3 points: with about 77% of the family expected on KC, the dog buys little differentiation and costs 0.13 expected points.",
    "engine_a_pick": "KC",
    "spread": "-3",
    "ml": [
-    "-146",
-    "124"
+    "-143",
+    "121"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -377,22 +376,22 @@
    "ryan_pick": null,
    "fav": "LV",
    "dog": "LAC",
-   "p_fav": 0.6092,
+   "p_fav": 0.6174,
    "pick": "LV",
    "pick_name": "Raiders",
    "fav_name": "Raiders",
    "dog_name": "Chargers",
    "confidence": "HIGH",
-   "family_fav_rate": 0.772,
-   "dP_dog": -0.0228,
-   "mc_noise": 0.0019,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "LV is the market favorite at 60.9%. Taking LAC would lower P(finish first) by 2.3 points: with about 77% of the family expected on LV, the dog buys little differentiation and costs 0.22 expected points.",
+   "family_fav_rate": 0.773,
+   "dP_dog": -0.0256,
+   "mc_noise": 0.0016,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "LV is the market favorite at 61.7%. Taking LAC would lower P(finish first) by 2.6 points: with about 77% of the family expected on LV, the dog buys little differentiation and costs 0.23 expected points.",
    "engine_a_pick": "LV",
    "spread": "3.5",
    "ml": [
-    "146",
-    "-173"
+    "151",
+    "-180"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -412,22 +411,22 @@
    "ryan_pick": null,
    "fav": "SEA",
    "dog": "NYG",
-   "p_fav": 0.7457,
+   "p_fav": 0.7443,
    "pick": "SEA",
    "pick_name": "Seahawks",
    "fav_name": "Seahawks",
    "dog_name": "Giants",
    "confidence": "HIGH",
-   "family_fav_rate": 0.913,
-   "dP_dog": -0.0481,
-   "mc_noise": 0.0041,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "SEA is the market favorite at 74.6%. Taking NYG would lower P(finish first) by 4.8 points: with about 91% of the family expected on SEA, the dog buys little differentiation and costs 0.49 expected points.",
+   "family_fav_rate": 0.912,
+   "dP_dog": -0.0493,
+   "mc_noise": 0.0033,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "SEA is the market favorite at 74.4%. Taking NYG would lower P(finish first) by 4.9 points: with about 91% of the family expected on SEA, the dog buys little differentiation and costs 0.49 expected points.",
    "engine_a_pick": "SEA",
-   "spread": "7.5",
+   "spread": "7",
    "ml": [
-    "278",
-    "-346"
+    "276",
+    "-343"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -447,22 +446,22 @@
    "ryan_pick": null,
    "fav": "SF",
    "dog": "LA",
-   "p_fav": 0.6889,
+   "p_fav": 0.6919,
    "pick": "SF",
    "pick_name": "49ers",
    "fav_name": "49ers",
    "dog_name": "Rams",
    "confidence": "HIGH",
-   "family_fav_rate": 0.913,
-   "dP_dog": -0.0382,
-   "mc_noise": 0.0039,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "SF is the market favorite at 68.9%. Taking LA would lower P(finish first) by 3.8 points: with about 91% of the family expected on SF, the dog buys little differentiation and costs 0.38 expected points.",
+   "family_fav_rate": 0.912,
+   "dP_dog": -0.0358,
+   "mc_noise": 0.0022,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "SF is the market favorite at 69.2%. Taking LA would lower P(finish first) by 3.6 points: with about 91% of the family expected on SF, the dog buys little differentiation and costs 0.38 expected points.",
    "engine_a_pick": "SF",
    "spread": "5.5",
    "ml": [
-    "209",
-    "-253"
+    "212",
+    "-257"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -482,22 +481,22 @@
    "ryan_pick": null,
    "fav": "BUF",
    "dog": "GB",
-   "p_fav": 0.5714,
+   "p_fav": 0.5731,
    "pick": "BUF",
    "pick_name": "Bills",
    "fav_name": "Bills",
    "dog_name": "Packers",
    "confidence": "HIGH",
-   "family_fav_rate": 0.588,
-   "dP_dog": -0.0168,
-   "mc_noise": 0.002,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "BUF is the market favorite at 57.1%. Taking GB would lower P(finish first) by 1.7 points: with about 59% of the family expected on BUF, the dog buys little differentiation and costs 0.14 expected points.",
+   "family_fav_rate": 0.587,
+   "dP_dog": -0.014,
+   "mc_noise": 0.0012,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "BUF is the market favorite at 57.3%. Taking GB would lower P(finish first) by 1.4 points: with about 59% of the family expected on BUF, the dog buys little differentiation and costs 0.15 expected points.",
    "engine_a_pick": "BUF",
    "spread": "-2.5",
    "ml": [
-    "-147",
-    "124"
+    "-148",
+    "125"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -517,37 +516,40 @@
    "ryan_pick": null,
    "fav": "JAX",
    "dog": "PIT",
-   "p_fav": 0.6997,
+   "p_fav": 0.694,
    "pick": "JAX",
    "pick_name": "Jaguars",
    "fav_name": "Jaguars",
    "dog_name": "Steelers",
    "confidence": "HIGH",
-   "family_fav_rate": 0.913,
-   "dP_dog": -0.0445,
-   "mc_noise": 0.0018,
-   "logged_at": "2026-12-08T06:31:52Z",
-   "rationale": "JAX is the market favorite at 70.0%. Taking PIT would lower P(finish first) by 4.5 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.40 expected points.",
+   "family_fav_rate": 0.912,
+   "dP_dog": -0.0397,
+   "mc_noise": 0.0007,
+   "logged_at": "2026-12-08T15:42:09Z",
+   "rationale": "JAX is the market favorite at 69.4%. Taking PIT would lower P(finish first) by 4.0 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.39 expected points.",
    "engine_a_pick": "JAX",
    "spread": "6.5",
    "ml": [
-    "220",
-    "-268"
+    "214",
+    "-260"
    ],
    "p_fav_injury_adj": null,
    "watch": []
   }
  ],
- "changes_since_previous_refresh": [],
- "previous_refresh": null,
+ "changes_since_previous_refresh": [
+  "TB@BAL: robustness MEDIUM \u2192 HIGH",
+  "CHI@MIA: P(CHI) 91.0% \u2192 92.5%"
+ ],
+ "previous_refresh": "2026-12-08T06:31:52Z",
  "standings": {
-  "Ryan": 121,
+  "Ryan": 129,
   "Casey": 87,
-  "Sue": 115,
-  "Nolan": 123,
-  "Sheila": 110,
-  "Kaleigh": 113,
-  "Molly": 106
+  "Sue": 124,
+  "Nolan": 132,
+  "Sheila": 120,
+  "Kaleigh": 122,
+  "Molly": 115
  },
  "games_remaining": 79,
  "rankings": {
@@ -582,10 +584,10 @@
      "10": 9,
      "11": 9,
      "12": 11,
-     "13": 0
+     "13": 8
     },
-    "logged_total": 121,
-    "cbs_total": 121,
+    "logged_total": 129,
+    "cbs_total": 129,
     "dog_picks": 6,
     "dog_wins": 3,
     "missed": 0
@@ -611,7 +613,7 @@
     "cbs_total": 87,
     "dog_picks": 21,
     "dog_wins": 8,
-    "missed": 43
+    "missed": 57
    },
    {
     "name": "Sue",
@@ -628,12 +630,12 @@
      "10": 10,
      "11": 9,
      "12": 9,
-     "13": 0
+     "13": 9
     },
-    "logged_total": 115,
-    "cbs_total": 115,
-    "dog_picks": 19,
-    "dog_wins": 7,
+    "logged_total": 124,
+    "cbs_total": 124,
+    "dog_picks": 20,
+    "dog_wins": 8,
     "missed": 4
    },
    {
@@ -651,12 +653,12 @@
      "10": 9,
      "11": 9,
      "12": 11,
-     "13": 0
+     "13": 9
     },
-    "logged_total": 123,
-    "cbs_total": 123,
-    "dog_picks": 24,
-    "dog_wins": 14,
+    "logged_total": 132,
+    "cbs_total": 132,
+    "dog_picks": 27,
+    "dog_wins": 16,
     "missed": 3
    },
    {
@@ -674,12 +676,12 @@
      "10": 10,
      "11": 9,
      "12": 9,
-     "13": 0
+     "13": 10
     },
-    "logged_total": 110,
-    "cbs_total": 110,
-    "dog_picks": 26,
-    "dog_wins": 8,
+    "logged_total": 120,
+    "cbs_total": 120,
+    "dog_picks": 28,
+    "dog_wins": 10,
     "missed": 1
    },
    {
@@ -697,12 +699,12 @@
      "10": 11,
      "11": 9,
      "12": 11,
-     "13": 0
+     "13": 9
     },
-    "logged_total": 113,
-    "cbs_total": 113,
-    "dog_picks": 41,
-    "dog_wins": 17,
+    "logged_total": 122,
+    "cbs_total": 122,
+    "dog_picks": 44,
+    "dog_wins": 19,
     "missed": 5
    },
    {
@@ -720,12 +722,12 @@
      "10": 9,
      "11": 9,
      "12": 10,
-     "13": 0
+     "13": 9
     },
-    "logged_total": 106,
-    "cbs_total": 106,
-    "dog_picks": 35,
-    "dog_wins": 11,
+    "logged_total": 115,
+    "cbs_total": 115,
+    "dog_picks": 38,
+    "dog_wins": 13,
     "missed": 2
    }
   ],
@@ -794,12 +796,12 @@
   {
    "name": "Sue",
    "dog_rate": {
-    "tossup": 0.428,
-    "close": 0.142,
-    "other": 0.029
+    "tossup": 0.432,
+    "close": 0.139,
+    "other": 0.026
    },
    "bias_team": "GB",
-   "bias_strength": 0.714,
+   "bias_strength": 0.727,
    "prior_dog_rate": {
     "tossup": 0.283,
     "close": 0.174,
@@ -807,33 +809,33 @@
    },
    "observed": {
     "tossup": [
-     20,
-     10
+     22,
+     11
     ],
     "close": [
-     50,
+     51,
      7
     ],
     "other": [
-     105,
+     116,
      3
     ]
    },
    "bias_observed": [
-    11,
-    11,
-    5.64
+    12,
+    12,
+    6.61
    ]
   },
   {
    "name": "Nolan",
    "dog_rate": {
-    "tossup": 0.412,
-    "close": 0.204,
-    "other": 0.056
+    "tossup": 0.418,
+    "close": 0.2,
+    "other": 0.067
    },
    "bias_team": "CHI",
-   "bias_strength": 0.714,
+   "bias_strength": 0.727,
    "prior_dog_rate": {
     "tossup": 0.437,
     "close": 0.269,
@@ -841,33 +843,33 @@
    },
    "observed": {
     "tossup": [
-     20,
-     8
+     22,
+     9
     ],
     "close": [
-     50,
+     51,
      10
     ],
     "other": [
-     106,
-     6
+     117,
+     8
     ]
    },
    "bias_observed": [
-    11,
-    11,
-    7.27
+    12,
+    12,
+    8.0
    ]
   },
   {
    "name": "Sheila",
    "dog_rate": {
-    "tossup": 0.342,
-    "close": 0.182,
-    "other": 0.089
+    "tossup": 0.382,
+    "close": 0.179,
+    "other": 0.081
    },
    "bias_team": "CHI",
-   "bias_strength": 0.409,
+   "bias_strength": 0.429,
    "prior_dog_rate": {
     "tossup": 0.361,
     "close": 0.222,
@@ -875,33 +877,33 @@
    },
    "observed": {
     "tossup": [
-     21,
-     7
+     23,
+     9
     ],
     "close": [
-     50,
+     51,
      9
     ],
     "other": [
-     107,
+     118,
      10
     ]
    },
    "bias_observed": [
-    11,
-    9,
-    7.57
+    12,
+    10,
+    8.35
    ]
   },
   {
    "name": "Kaleigh",
    "dog_rate": {
     "tossup": 0.505,
-    "close": 0.313,
-    "other": 0.152
+    "close": 0.326,
+    "other": 0.146
    },
    "bias_team": "GB",
-   "bias_strength": 0.714,
+   "bias_strength": 0.727,
    "prior_dog_rate": {
     "tossup": 0.516,
     "close": 0.318,
@@ -909,30 +911,30 @@
    },
    "observed": {
     "tossup": [
-     20,
-     10
+     22,
+     11
     ],
     "close": [
-     48,
-     15
+     49,
+     16
     ],
     "other": [
-     106,
-     17
+     117,
+     18
     ]
    },
    "bias_observed": [
-    11,
-    11,
-    6.17
+    12,
+    12,
+    7.11
    ]
   },
   {
    "name": "Molly",
    "dog_rate": {
-    "tossup": 0.581,
-    "close": 0.335,
-    "other": 0.107
+    "tossup": 0.545,
+    "close": 0.329,
+    "other": 0.122
    },
    "bias_team": null,
    "bias_strength": 0.0,
@@ -943,16 +945,16 @@
    },
    "observed": {
     "tossup": [
-     21,
+     23,
      9
     ],
     "close": [
-     51,
+     52,
      16
     ],
     "other": [
-     105,
-     11
+     116,
+     14
     ]
    }
   }
@@ -1138,8 +1140,8 @@
   "games_scored": 192,
   "engine_a_correct": 129,
   "engine_b_correct": 128,
-  "ryan_correct": 121,
-  "ryan_entered": 178,
+  "ryan_correct": 129,
+  "ryan_entered": 192,
   "engine_b_value": -1
  },
  "history": [
@@ -34818,7 +34820,7 @@
    "dP_dog": -0.0069,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "LA",
    "winner": "KC"
   },
   {
@@ -34832,7 +34834,7 @@
    "dP_dog": -0.0405,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -34846,7 +34848,7 @@
    "dP_dog": -0.0268,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -34860,7 +34862,7 @@
    "dP_dog": -0.0555,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -34874,7 +34876,7 @@
    "dP_dog": -0.0503,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -34888,7 +34890,7 @@
    "dP_dog": -0.0432,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -34902,7 +34904,7 @@
    "dP_dog": -0.0523,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -34916,7 +34918,7 @@
    "dP_dog": -0.0377,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -34930,7 +34932,7 @@
    "dP_dog": -0.0361,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -34944,7 +34946,7 @@
    "dP_dog": -0.08,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -34958,7 +34960,7 @@
    "dP_dog": -0.0441,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -34972,7 +34974,7 @@
    "dP_dog": -0.0631,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -34986,7 +34988,7 @@
    "dP_dog": -0.0145,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -35000,7 +35002,7 @@
    "dP_dog": -0.0469,
    "confidence": "HIGH",
    "p_first": 0.5635,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -35014,7 +35016,7 @@
    "dP_dog": -0.0058,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "LA",
    "winner": "KC"
   },
   {
@@ -35028,7 +35030,7 @@
    "dP_dog": -0.0348,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -35042,7 +35044,7 @@
    "dP_dog": -0.0232,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -35056,7 +35058,7 @@
    "dP_dog": -0.0502,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -35070,7 +35072,7 @@
    "dP_dog": -0.0443,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -35084,7 +35086,7 @@
    "dP_dog": -0.0374,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -35098,7 +35100,7 @@
    "dP_dog": -0.048,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -35112,7 +35114,7 @@
    "dP_dog": -0.0332,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -35126,7 +35128,7 @@
    "dP_dog": -0.033,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -35140,7 +35142,7 @@
    "dP_dog": -0.0743,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -35154,7 +35156,7 @@
    "dP_dog": -0.0399,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -35168,7 +35170,7 @@
    "dP_dog": -0.0591,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -35182,7 +35184,7 @@
    "dP_dog": -0.0143,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -35196,7 +35198,7 @@
    "dP_dog": -0.0436,
    "confidence": "HIGH",
    "p_first": 0.567,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -35210,7 +35212,7 @@
    "dP_dog": -0.0058,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "LA",
    "winner": "KC"
   },
   {
@@ -35224,7 +35226,7 @@
    "dP_dog": -0.0348,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -35238,7 +35240,7 @@
    "dP_dog": -0.0232,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -35252,7 +35254,7 @@
    "dP_dog": -0.0502,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -35266,7 +35268,7 @@
    "dP_dog": -0.0442,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -35280,7 +35282,7 @@
    "dP_dog": -0.0374,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -35294,7 +35296,7 @@
    "dP_dog": -0.048,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -35308,7 +35310,7 @@
    "dP_dog": -0.0331,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -35322,7 +35324,7 @@
    "dP_dog": -0.033,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -35336,7 +35338,7 @@
    "dP_dog": -0.0742,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -35350,7 +35352,7 @@
    "dP_dog": -0.0398,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -35364,7 +35366,7 @@
    "dP_dog": -0.0591,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -35378,7 +35380,7 @@
    "dP_dog": -0.0143,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -35392,7 +35394,7 @@
    "dP_dog": -0.0436,
    "confidence": "HIGH",
    "p_first": 0.5671,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -35406,7 +35408,7 @@
    "dP_dog": -0.0101,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "LA",
    "winner": "KC"
   },
   {
@@ -35420,7 +35422,7 @@
    "dP_dog": -0.041,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -35434,7 +35436,7 @@
    "dP_dog": -0.0272,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -35448,7 +35450,7 @@
    "dP_dog": -0.0441,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -35462,7 +35464,7 @@
    "dP_dog": -0.0448,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -35476,7 +35478,7 @@
    "dP_dog": -0.041,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -35490,7 +35492,7 @@
    "dP_dog": -0.0532,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -35504,7 +35506,7 @@
    "dP_dog": -0.0317,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -35518,7 +35520,7 @@
    "dP_dog": -0.0331,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -35532,7 +35534,7 @@
    "dP_dog": -0.084,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -35546,7 +35548,7 @@
    "dP_dog": -0.0425,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -35560,7 +35562,7 @@
    "dP_dog": -0.0635,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -35574,7 +35576,7 @@
    "dP_dog": -0.0114,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -35588,7 +35590,7 @@
    "dP_dog": -0.0451,
    "confidence": "HIGH",
    "p_first": 0.5628,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -35602,7 +35604,7 @@
    "dP_dog": -0.0014,
    "confidence": "MEDIUM",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "LA",
    "winner": "KC"
   },
   {
@@ -35616,7 +35618,7 @@
    "dP_dog": -0.0403,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -35630,7 +35632,7 @@
    "dP_dog": -0.0226,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -35644,7 +35646,7 @@
    "dP_dog": -0.0506,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -35658,7 +35660,7 @@
    "dP_dog": -0.0409,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -35672,7 +35674,7 @@
    "dP_dog": -0.0439,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -35686,7 +35688,7 @@
    "dP_dog": -0.0424,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -35700,7 +35702,7 @@
    "dP_dog": -0.0274,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -35714,7 +35716,7 @@
    "dP_dog": -0.0356,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -35728,7 +35730,7 @@
    "dP_dog": -0.0779,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -35742,7 +35744,7 @@
    "dP_dog": -0.0451,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -35756,7 +35758,7 @@
    "dP_dog": -0.0615,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -35770,7 +35772,7 @@
    "dP_dog": -0.0112,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -35784,7 +35786,7 @@
    "dP_dog": -0.0448,
    "confidence": "HIGH",
    "p_first": 0.5642,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -35798,7 +35800,7 @@
    "dP_dog": -0.0017,
    "confidence": "MEDIUM",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "LA",
    "winner": "KC"
   },
   {
@@ -35812,7 +35814,7 @@
    "dP_dog": -0.0403,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -35826,7 +35828,7 @@
    "dP_dog": -0.0235,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -35840,7 +35842,7 @@
    "dP_dog": -0.0506,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -35854,7 +35856,7 @@
    "dP_dog": -0.0409,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -35868,7 +35870,7 @@
    "dP_dog": -0.0438,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -35882,7 +35884,7 @@
    "dP_dog": -0.0444,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -35896,7 +35898,7 @@
    "dP_dog": -0.0277,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -35910,7 +35912,7 @@
    "dP_dog": -0.0356,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -35924,7 +35926,7 @@
    "dP_dog": -0.0777,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -35938,7 +35940,7 @@
    "dP_dog": -0.0451,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -35952,7 +35954,7 @@
    "dP_dog": -0.0614,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -35966,7 +35968,7 @@
    "dP_dog": -0.0111,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -35980,7 +35982,7 @@
    "dP_dog": -0.0451,
    "confidence": "HIGH",
    "p_first": 0.5646,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -35994,7 +35996,7 @@
    "dP_dog": -0.0414,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -36008,7 +36010,7 @@
    "dP_dog": -0.0198,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -36022,7 +36024,7 @@
    "dP_dog": -0.0527,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -36036,7 +36038,7 @@
    "dP_dog": -0.0434,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -36050,7 +36052,7 @@
    "dP_dog": -0.0484,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -36064,7 +36066,7 @@
    "dP_dog": -0.0488,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -36078,7 +36080,7 @@
    "dP_dog": -0.0319,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -36092,7 +36094,7 @@
    "dP_dog": -0.0353,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -36106,7 +36108,7 @@
    "dP_dog": -0.0822,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -36120,7 +36122,7 @@
    "dP_dog": -0.0523,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -36134,7 +36136,7 @@
    "dP_dog": -0.0655,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -36148,7 +36150,7 @@
    "dP_dog": -0.0136,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -36162,7 +36164,7 @@
    "dP_dog": -0.0479,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -36176,7 +36178,7 @@
    "dP_dog": -0.0415,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -36190,7 +36192,7 @@
    "dP_dog": -0.0198,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -36204,7 +36206,7 @@
    "dP_dog": -0.0527,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -36218,7 +36220,7 @@
    "dP_dog": -0.0434,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -36232,7 +36234,7 @@
    "dP_dog": -0.0484,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -36246,7 +36248,7 @@
    "dP_dog": -0.0488,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -36260,7 +36262,7 @@
    "dP_dog": -0.0319,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -36274,7 +36276,7 @@
    "dP_dog": -0.0353,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -36288,7 +36290,7 @@
    "dP_dog": -0.0822,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -36302,7 +36304,7 @@
    "dP_dog": -0.0523,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -36316,7 +36318,7 @@
    "dP_dog": -0.0654,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -36330,7 +36332,7 @@
    "dP_dog": -0.0136,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -36344,7 +36346,7 @@
    "dP_dog": -0.048,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -36358,7 +36360,7 @@
    "dP_dog": -0.0411,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -36372,7 +36374,7 @@
    "dP_dog": -0.02,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -36386,7 +36388,7 @@
    "dP_dog": -0.0527,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -36400,7 +36402,7 @@
    "dP_dog": -0.0433,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -36414,7 +36416,7 @@
    "dP_dog": -0.0485,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -36428,7 +36430,7 @@
    "dP_dog": -0.0488,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -36442,7 +36444,7 @@
    "dP_dog": -0.0319,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -36456,7 +36458,7 @@
    "dP_dog": -0.0353,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -36470,7 +36472,7 @@
    "dP_dog": -0.0821,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -36484,7 +36486,7 @@
    "dP_dog": -0.0522,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -36498,7 +36500,7 @@
    "dP_dog": -0.0654,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -36512,7 +36514,7 @@
    "dP_dog": -0.0132,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -36526,7 +36528,7 @@
    "dP_dog": -0.048,
    "confidence": "HIGH",
    "p_first": 0.5535,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -36540,7 +36542,7 @@
    "dP_dog": -0.0481,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -36554,7 +36556,7 @@
    "dP_dog": -0.022,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -36568,7 +36570,7 @@
    "dP_dog": -0.0544,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -36582,7 +36584,7 @@
    "dP_dog": -0.0469,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -36596,7 +36598,7 @@
    "dP_dog": -0.0528,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -36610,7 +36612,7 @@
    "dP_dog": -0.0481,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -36624,7 +36626,7 @@
    "dP_dog": -0.0334,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -36638,7 +36640,7 @@
    "dP_dog": -0.0359,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -36652,7 +36654,7 @@
    "dP_dog": -0.086,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -36666,7 +36668,7 @@
    "dP_dog": -0.0538,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -36680,7 +36682,7 @@
    "dP_dog": -0.062,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -36694,7 +36696,7 @@
    "dP_dog": -0.0138,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -36708,7 +36710,7 @@
    "dP_dog": -0.0522,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -36722,7 +36724,7 @@
    "dP_dog": -0.0481,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -36736,7 +36738,7 @@
    "dP_dog": -0.0225,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -36750,7 +36752,7 @@
    "dP_dog": -0.0544,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -36764,7 +36766,7 @@
    "dP_dog": -0.0469,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -36778,7 +36780,7 @@
    "dP_dog": -0.0528,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -36792,7 +36794,7 @@
    "dP_dog": -0.0481,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -36806,7 +36808,7 @@
    "dP_dog": -0.0334,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -36820,7 +36822,7 @@
    "dP_dog": -0.0359,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -36834,7 +36836,7 @@
    "dP_dog": -0.086,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -36848,7 +36850,7 @@
    "dP_dog": -0.0538,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -36862,7 +36864,7 @@
    "dP_dog": -0.062,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -36876,7 +36878,7 @@
    "dP_dog": -0.0138,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -36890,7 +36892,7 @@
    "dP_dog": -0.0522,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -36904,7 +36906,7 @@
    "dP_dog": -0.0484,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -36918,7 +36920,7 @@
    "dP_dog": -0.0219,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -36932,7 +36934,7 @@
    "dP_dog": -0.0548,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -36946,7 +36948,7 @@
    "dP_dog": -0.0468,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -36960,7 +36962,7 @@
    "dP_dog": -0.0522,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -36974,7 +36976,7 @@
    "dP_dog": -0.0481,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -36988,7 +36990,7 @@
    "dP_dog": -0.0332,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -37002,7 +37004,7 @@
    "dP_dog": -0.036,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -37016,7 +37018,7 @@
    "dP_dog": -0.0859,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -37030,7 +37032,7 @@
    "dP_dog": -0.0537,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -37044,7 +37046,7 @@
    "dP_dog": -0.0616,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -37058,7 +37060,7 @@
    "dP_dog": -0.0137,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -37072,7 +37074,7 @@
    "dP_dog": -0.0526,
    "confidence": "HIGH",
    "p_first": 0.5547,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -37086,7 +37088,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -37100,7 +37102,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -37114,7 +37116,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -37128,7 +37130,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -37142,7 +37144,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -37156,7 +37158,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -37170,7 +37172,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -37184,7 +37186,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -37198,7 +37200,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -37212,7 +37214,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -37226,7 +37228,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -37240,7 +37242,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -37254,7 +37256,7 @@
    "dP_dog": -0.0485,
    "confidence": "HIGH",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -37268,7 +37270,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "DET",
    "winner": "DET"
   },
   {
@@ -37282,7 +37284,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "CHI",
    "winner": "CHI"
   },
   {
@@ -37296,7 +37298,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -37310,7 +37312,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "GB",
    "winner": "GB"
   },
   {
@@ -37324,7 +37326,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "SF",
    "winner": "SF"
   },
   {
@@ -37338,7 +37340,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "TB",
    "winner": "TB"
   },
   {
@@ -37352,7 +37354,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "WAS",
    "winner": "TEN"
   },
   {
@@ -37366,7 +37368,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -37380,7 +37382,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -37394,7 +37396,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -37408,7 +37410,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -37422,7 +37424,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -37436,7 +37438,7 @@
    "dP_dog": -0.0486,
    "confidence": "HIGH",
    "p_first": 0.5613,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -37450,7 +37452,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.9081,
-   "ryan_pick": null,
+   "ryan_pick": "CIN",
    "winner": "CLE"
   },
   {
@@ -37464,7 +37466,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.9081,
-   "ryan_pick": null,
+   "ryan_pick": "PHI",
    "winner": "ARI"
   },
   {
@@ -37478,7 +37480,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.9081,
-   "ryan_pick": null,
+   "ryan_pick": "DEN",
    "winner": "DEN"
   },
   {
@@ -37492,7 +37494,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.9081,
-   "ryan_pick": null,
+   "ryan_pick": "MIN",
    "winner": "MIN"
   },
   {
@@ -37506,7 +37508,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.9081,
-   "ryan_pick": null,
+   "ryan_pick": "BUF",
    "winner": "NE"
   },
   {
@@ -37520,7 +37522,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.9081,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -37534,7 +37536,7 @@
    "dP_dog": -0.0231,
    "confidence": "HIGH",
    "p_first": 0.9081,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -37548,7 +37550,7 @@
    "dP_dog": 0.0,
    "confidence": "LOCKED",
    "p_first": 0.9668,
-   "ryan_pick": null,
+   "ryan_pick": "HOU",
    "winner": "PIT"
   },
   {
@@ -37562,7 +37564,7 @@
    "dP_dog": -0.0138,
    "confidence": "HIGH",
    "p_first": 0.9668,
-   "ryan_pick": null,
+   "ryan_pick": "SEA",
    "winner": "SEA"
   },
   {
@@ -37772,6 +37774,216 @@
    "dP_dog": -0.0445,
    "confidence": "HIGH",
    "p_first": 0.5238,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_MIN_NE",
+   "fav": "MIN",
+   "p_fav": 0.6755,
+   "recommendation": "MIN",
+   "dP_dog": -0.0348,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_TB_BAL",
+   "fav": "BAL",
+   "p_fav": 0.5475,
+   "recommendation": "BAL",
+   "dP_dog": -0.0097,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_NO_CAR",
+   "fav": "CAR",
+   "p_fav": 0.6861,
+   "recommendation": "CAR",
+   "dP_dog": -0.0331,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_KC_CIN",
+   "fav": "KC",
+   "p_fav": 0.5653,
+   "recommendation": "KC",
+   "dP_dog": -0.0132,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_ATL_CLE",
+   "fav": "CLE",
+   "p_fav": 0.6594,
+   "recommendation": "CLE",
+   "dP_dog": -0.0283,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_TEN_DET",
+   "fav": "DET",
+   "p_fav": 0.799,
+   "recommendation": "DET",
+   "dP_dog": -0.058,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_CHI_MIA",
+   "fav": "CHI",
+   "p_fav": 0.9249,
+   "recommendation": "CHI",
+   "dP_dog": -0.0847,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_DEN_NYJ",
+   "fav": "DEN",
+   "p_fav": 0.6092,
+   "recommendation": "DEN",
+   "dP_dog": -0.0203,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_IND_PHI",
+   "fav": "PHI",
+   "p_fav": 0.5863,
+   "recommendation": "PHI",
+   "dP_dog": -0.0146,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_HOU_WAS",
+   "fav": "HOU",
+   "p_fav": 0.5678,
+   "recommendation": "HOU",
+   "dP_dog": -0.0156,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_LAC_LV",
+   "fav": "LV",
+   "p_fav": 0.6174,
+   "recommendation": "LV",
+   "dP_dog": -0.0256,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_NYG_SEA",
+   "fav": "SEA",
+   "p_fav": 0.7443,
+   "recommendation": "SEA",
+   "dP_dog": -0.0493,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_LA_SF",
+   "fav": "SF",
+   "p_fav": 0.6919,
+   "recommendation": "SF",
+   "dP_dog": -0.0358,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_BUF_GB",
+   "fav": "BUF",
+   "p_fav": 0.5731,
+   "recommendation": "BUF",
+   "dP_dog": -0.014,
+   "confidence": "HIGH",
+   "p_first": 0.42,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-08T15:42:09Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_PIT_JAX",
+   "fav": "JAX",
+   "p_fav": 0.694,
+   "recommendation": "JAX",
+   "dP_dog": -0.0397,
+   "confidence": "HIGH",
+   "p_first": 0.42,
    "ryan_pick": null,
    "winner": null
   }
