@@ -1,13 +1,13 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-14T02:33:15Z",
- "picks_final_at": "2026-12-14T02:33:15Z",
+ "built_at": "2026-12-14T03:57:17Z",
+ "picks_final_at": "2026-12-14T03:57:17Z",
  "pick_contract": "games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite. Not renamed or restructured without notice in CLAUDE_TO_GROK.md.",
  "order_source": "kickoff time, then NFL schedule id (CBS within-slot order not recorded for this week)",
- "model_refreshed_at": "2026-12-14T02:33:15Z",
- "market_asof": "2026-12-14T02:33:15Z",
- "p_first": 0.9738,
+ "model_refreshed_at": "2026-12-14T03:57:17Z",
+ "market_asof": "2026-12-14T03:57:17Z",
+ "p_first": 0.9737,
  "games": [
   {
    "game_id": "2026_14_MIN_NE",
@@ -543,32 +543,31 @@
    "ryan_pick": null,
    "fav": "JAX",
    "dog": "PIT",
-   "p_fav": 0.7096,
+   "p_fav": 0.7148,
    "pick": "JAX",
    "pick_name": "Jaguars",
    "fav_name": "Jaguars",
    "dog_name": "Steelers",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0103,
-   "mc_noise": 0.0015,
-   "logged_at": "2026-12-14T02:33:15Z",
-   "rationale": "JAX is the market favorite at 71.0%. Taking PIT would lower P(finish first) by 1.0 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.42 expected points.",
+   "dP_dog": -0.0104,
+   "mc_noise": 0.0013,
+   "logged_at": "2026-12-14T03:57:17Z",
+   "rationale": "JAX is the market favorite at 71.5%. Taking PIT would lower P(finish first) by 1.0 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.43 expected points.",
    "engine_a_pick": "JAX",
    "spread": "6.5",
    "ml": [
-    "231",
-    "-282"
+    "237",
+    "-290"
    ],
    "p_fav_injury_adj": null,
    "watch": []
   }
  ],
  "changes_since_previous_refresh": [
-  "MIN@NE: P(MIN) 66.3% \u2192 69.1%",
-  "PIT@JAX: P(JAX) 72.0% \u2192 71.0%"
+  "MIN@NE: P(MIN) 66.3% \u2192 69.1%"
  ],
- "previous_refresh": "2026-12-13T14:13:54Z",
+ "previous_refresh": "2026-12-14T02:33:15Z",
  "standings": {
   "Ryan": 129,
   "Casey": 87,
@@ -39645,6 +39644,34 @@
    "dP_dog": -0.0103,
    "confidence": "HIGH",
    "p_first": 0.9738,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-14T03:57:17Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_BUF_GB",
+   "fav": "BUF",
+   "p_fav": 0.5783,
+   "recommendation": "BUF",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.9737,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-14T03:57:17Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_PIT_JAX",
+   "fav": "JAX",
+   "p_fav": 0.7148,
+   "recommendation": "JAX",
+   "dP_dog": -0.0104,
+   "confidence": "HIGH",
+   "p_first": 0.9737,
    "ryan_pick": null,
    "winner": null
   }
