@@ -1,12 +1,12 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-14T03:57:17Z",
- "picks_final_at": "2026-12-14T03:57:17Z",
+ "built_at": "2026-12-14T04:33:23Z",
+ "picks_final_at": "2026-12-14T04:33:23Z",
  "pick_contract": "games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite. Not renamed or restructured without notice in CLAUDE_TO_GROK.md.",
  "order_source": "kickoff time, then NFL schedule id (CBS within-slot order not recorded for this week)",
- "model_refreshed_at": "2026-12-14T03:57:17Z",
- "market_asof": "2026-12-14T03:57:17Z",
+ "model_refreshed_at": "2026-12-14T04:33:23Z",
+ "market_asof": "2026-12-14T04:33:22Z",
  "p_first": 0.9737,
  "games": [
   {
@@ -552,7 +552,7 @@
    "family_fav_rate": 0.912,
    "dP_dog": -0.0104,
    "mc_noise": 0.0013,
-   "logged_at": "2026-12-14T03:57:17Z",
+   "logged_at": "2026-12-14T04:33:23Z",
    "rationale": "JAX is the market favorite at 71.5%. Taking PIT would lower P(finish first) by 1.0 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.43 expected points.",
    "engine_a_pick": "JAX",
    "spread": "6.5",
@@ -567,7 +567,7 @@
  "changes_since_previous_refresh": [
   "MIN@NE: P(MIN) 66.3% \u2192 69.1%"
  ],
- "previous_refresh": "2026-12-14T02:33:15Z",
+ "previous_refresh": "2026-12-14T03:57:17Z",
  "standings": {
   "Ryan": 129,
   "Casey": 87,
@@ -39663,6 +39663,34 @@
   },
   {
    "logged_at": "2026-12-14T03:57:17Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_PIT_JAX",
+   "fav": "JAX",
+   "p_fav": 0.7148,
+   "recommendation": "JAX",
+   "dP_dog": -0.0104,
+   "confidence": "HIGH",
+   "p_first": 0.9737,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-14T04:33:23Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_BUF_GB",
+   "fav": "BUF",
+   "p_fav": 0.5783,
+   "recommendation": "BUF",
+   "dP_dog": 0.0,
+   "confidence": "LOCKED",
+   "p_first": 0.9737,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-14T04:33:23Z",
    "season": 2026,
    "week": 14,
    "game_id": "2026_14_PIT_JAX",
