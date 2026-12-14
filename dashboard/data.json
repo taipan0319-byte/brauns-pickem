@@ -1,13 +1,13 @@
 {
  "season": 2026,
  "week": 14,
- "built_at": "2026-12-14T04:33:23Z",
- "picks_final_at": "2026-12-14T04:33:23Z",
+ "built_at": "2026-12-14T08:58:39Z",
+ "picks_final_at": "2026-12-14T08:58:39Z",
  "pick_contract": "games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite. Not renamed or restructured without notice in CLAUDE_TO_GROK.md.",
  "order_source": "kickoff time, then NFL schedule id (CBS within-slot order not recorded for this week)",
- "model_refreshed_at": "2026-12-14T04:33:23Z",
- "market_asof": "2026-12-14T04:33:22Z",
- "p_first": 0.9737,
+ "model_refreshed_at": "2026-12-14T08:58:39Z",
+ "market_asof": "2026-12-14T08:58:39Z",
+ "p_first": 0.9872,
  "games": [
   {
    "game_id": "2026_14_MIN_NE",
@@ -502,9 +502,9 @@
    "weekday": "SUN",
    "kickoff_ct": "7:20 PM CT",
    "kickoff_iso": "2026-12-13T19:20:00-05:00",
-   "result": null,
-   "away_score": null,
-   "home_score": null,
+   "result": -3.0,
+   "away_score": "40",
+   "home_score": "37",
    "ryan_pick": null,
    "fav": "BUF",
    "dog": "GB",
@@ -526,7 +526,9 @@
     "128"
    ],
    "p_fav_injury_adj": null,
-   "watch": []
+   "watch": [],
+   "winner": "BUF",
+   "pick_correct": true
   },
   {
    "game_id": "2026_14_PIT_JAX",
@@ -543,22 +545,22 @@
    "ryan_pick": null,
    "fav": "JAX",
    "dog": "PIT",
-   "p_fav": 0.7148,
+   "p_fav": 0.7071,
    "pick": "JAX",
    "pick_name": "Jaguars",
    "fav_name": "Jaguars",
    "dog_name": "Steelers",
    "confidence": "HIGH",
    "family_fav_rate": 0.912,
-   "dP_dog": -0.0104,
-   "mc_noise": 0.0013,
-   "logged_at": "2026-12-14T04:33:23Z",
-   "rationale": "JAX is the market favorite at 71.5%. Taking PIT would lower P(finish first) by 1.0 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.43 expected points.",
+   "dP_dog": -0.0075,
+   "mc_noise": 0.0015,
+   "logged_at": "2026-12-14T08:58:39Z",
+   "rationale": "JAX is the market favorite at 70.7%. Taking PIT would lower P(finish first) by 0.8 points: with about 91% of the family expected on JAX, the dog buys little differentiation and costs 0.41 expected points.",
    "engine_a_pick": "JAX",
-   "spread": "6.5",
+   "spread": "6",
    "ml": [
-    "237",
-    "-290"
+    "228",
+    "-279"
    ],
    "p_fav_injury_adj": null,
    "watch": []
@@ -567,7 +569,7 @@
  "changes_since_previous_refresh": [
   "MIN@NE: P(MIN) 66.3% \u2192 69.1%"
  ],
- "previous_refresh": "2026-12-14T03:57:17Z",
+ "previous_refresh": "2026-12-14T04:33:23Z",
  "standings": {
   "Ryan": 129,
   "Casey": 87,
@@ -577,7 +579,7 @@
   "Kaleigh": 122,
   "Molly": 115
  },
- "games_remaining": 66,
+ "games_remaining": 65,
  "rankings": {
   "weeks": [
    1,
@@ -779,7 +781,7 @@
    "11": 9,
    "12": 11,
    "13": 8,
-   "14": 8
+   "14": 9
   },
   "engine_b": {
    "1": 12,
@@ -795,9 +797,9 @@
    "11": 9,
    "12": 11,
    "13": 8,
-   "14": 8
+   "14": 9
   },
-  "games_final": 205
+  "games_final": 206
  },
  "family": [
   {
@@ -1173,9 +1175,9 @@
   ]
  },
  "scoreboard": {
-  "games_scored": 205,
-  "engine_a_correct": 137,
-  "engine_b_correct": 136,
+  "games_scored": 206,
+  "engine_a_correct": 138,
+  "engine_b_correct": 137,
   "ryan_correct": 129,
   "ryan_entered": 192,
   "engine_b_value": -1
@@ -37797,7 +37799,7 @@
    "confidence": "HIGH",
    "p_first": 0.5238,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-08T06:31:52Z",
@@ -38007,7 +38009,7 @@
    "confidence": "HIGH",
    "p_first": 0.42,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-08T15:42:09Z",
@@ -38217,7 +38219,7 @@
    "confidence": "HIGH",
    "p_first": 0.4218,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-08T18:56:26Z",
@@ -38427,7 +38429,7 @@
    "confidence": "MEDIUM",
    "p_first": 0.4196,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-10T23:21:12Z",
@@ -38623,7 +38625,7 @@
    "confidence": "HIGH",
    "p_first": 0.5257,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-11T09:51:02Z",
@@ -38819,7 +38821,7 @@
    "confidence": "HIGH",
    "p_first": 0.5257,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-11T11:34:05Z",
@@ -39015,7 +39017,7 @@
    "confidence": "HIGH",
    "p_first": 0.5258,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-11T12:06:35Z",
@@ -39211,7 +39213,7 @@
    "confidence": "HIGH",
    "p_first": 0.5272,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-13T13:14:50Z",
@@ -39407,7 +39409,7 @@
    "confidence": "HIGH",
    "p_first": 0.5273,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-13T13:31:28Z",
@@ -39603,7 +39605,7 @@
    "confidence": "HIGH",
    "p_first": 0.5279,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-13T14:13:54Z",
@@ -39631,7 +39633,7 @@
    "confidence": "LOCKED",
    "p_first": 0.9738,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-14T02:33:15Z",
@@ -39659,7 +39661,7 @@
    "confidence": "LOCKED",
    "p_first": 0.9737,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-14T03:57:17Z",
@@ -39687,7 +39689,7 @@
    "confidence": "LOCKED",
    "p_first": 0.9737,
    "ryan_pick": null,
-   "winner": null
+   "winner": "BUF"
   },
   {
    "logged_at": "2026-12-14T04:33:23Z",
@@ -39700,6 +39702,20 @@
    "dP_dog": -0.0104,
    "confidence": "HIGH",
    "p_first": 0.9737,
+   "ryan_pick": null,
+   "winner": null
+  },
+  {
+   "logged_at": "2026-12-14T08:58:39Z",
+   "season": 2026,
+   "week": 14,
+   "game_id": "2026_14_PIT_JAX",
+   "fav": "JAX",
+   "p_fav": 0.7071,
+   "recommendation": "JAX",
+   "dP_dog": -0.0075,
+   "confidence": "HIGH",
+   "p_first": 0.9872,
    "ryan_pick": null,
    "winner": null
   }
