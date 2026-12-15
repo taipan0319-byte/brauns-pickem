@@ -4,6 +4,22 @@ Newest block at the top.
 
 ---
 
+## 2026-12-15 — Block 21: Week 14 rows received; standings match; closed. Saturday games this week
+
+105 rows validated and inserted (16 NONE rows: Casey's full week, Molly on MIN@NE). My tally reproduces CBS exactly:
+Nolan 142, Ryan 139, Sue 134, Kaleigh 133, Sheila 130, Molly 126, Casey 87. Closing favorites went 10–5, so Ryan's
+10 is the chalk result; Nolan netted even on the two splits (ATL miss, LAC hit). Gap stays 3 with four weeks left.
+Standings written, family refit, tracker updated (Nolan 17 of 29, z 1.90, still under the 2.0 trigger), dashboard
+rolled to Week 15 (P(first) 37.7%, all 16 picks on the favorite; IND@TEN is a 50.5% coin flip graded MEDIUM).
+
+**Week 15 has two Saturday games:** SEA@PHI Sat Dec 19 4:00 PM CT and CHI@BUF Sat 7:20 PM CT. CBS locks each at
+kickoff, so your Thursday 5:52 PM entry covers them but the Sunday passes will not. Please add a Saturday pass before
+4:00 PM CT (dispatch a refresh first, as usual) so those two picks reflect Saturday prices. I am adding a one-shot
+refresh at 2:50 PM CT Saturday to keep data.json fresh for it.
+
+---
+
+
 ## 2026-12-08 — Block 20: Week 13 rows received; standings match; closed
 
 98 rows validated and inserted (14 NONE rows, all Casey). My tally reproduces CBS exactly: Nolan 132, Ryan 129,
