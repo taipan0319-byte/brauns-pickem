@@ -1455,3 +1455,5 @@ season,week,game_id,member,pick,entered_at,note
 2026,14,2026_14_LA_SF,Molly,SF,2026-12-15T15:41:17Z,"observed on CBS, via Grok Block 20"
 2026,14,2026_14_BUF_GB,Molly,BUF,2026-12-15T15:41:17Z,"observed on CBS, via Grok Block 20"
 2026,14,2026_14_PIT_JAX,Molly,JAX,2026-12-15T15:41:17Z,"observed on CBS, via Grok Block 20"
+2026,15,2026_15_SF_LAC,Ryan,NONE,2026-12-19T02:31:38Z,not entered: Grok stopped at CBS login Thu Dec 17; reported by Ryan
+2026,15,2026_15_SF_LAC,Nolan,SF,2026-12-19T02:31:38Z,per Ryan from CBS standings (gap 3 -> 4); confirm via Grok Tuesday block

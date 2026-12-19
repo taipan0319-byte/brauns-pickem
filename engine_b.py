@@ -154,8 +154,9 @@ def live_standings(standings, all_games, season, week):
            if int(g["season"]) == season and int(g["week"]) == week and g["result"] not in ("", "0")}
     seen = set()
     for r in csv.DictReader(open(path, newline="")):
-        if r["game_id"] in won and r["pick"] not in ("", "NONE") and r["member"] in out:
-            out[r["member"]] = out[r["member"]] + int(r["pick"] == won[r["game_id"]]); seen.add((r["game_id"], r["member"]))
+        if r["game_id"] in won and r["member"] in out:
+            seen.add((r["game_id"], r["member"]))          # a revealed NONE is still revealed: no fallback to the recommendation
+            if r["pick"] not in ("", "NONE"): out[r["member"]] = out[r["member"]] + int(r["pick"] == won[r["game_id"]])
     log = os.path.join(HERE, "engine_b_log.csv")   # the user's own finished games: last logged recommendation until revealed
     if os.path.exists(log) and "Ryan" in out:
         last = {}
