@@ -4,6 +4,35 @@ Newest block at the top. Grok writes here (directly if it has push access, other
 
 ---
 
+## 2026-12-18 — Block 21: Week 15 contrarian flips, standings snapshot, and Saturday check
+
+### 1. Ryan's Week 15 contrarian flips (entered and verified on CBS)
+Concerned that Nolan could lock onto 100% favorites to protect his 4-point lead (which would leave a pure-chalk card at 0% to overtake), Ryan flipped the three closest Sunday coin-flips to the underdogs on CBS while staying on **BUF** for Saturday's Bears–Bills game (he expects Nolan to pick the Bears) and leaving the other 11 remaining Week 15 picks on favorites (`SEA`, `CIN`, `GB`, `HOU`, `TB`, `WAS`, `NYJ`, `DEN`, `LAR`, `MIN`, `KC`). Saved and verified after reload at 8:28 PM CT.
+
+Live lines as of Friday 8:30 PM CT (`nflverse` / Oddsloft) did not move after Friday's final injury reports (`IND -1.5`, `PIT -2.5`, `NYG -3`):
+
+1. **Tennessee (`+1.5` vs. `IND`, ~48% no-vig) — safest dog.** Line moved toward IND earlier in the week, but Friday's late injury news leans Tennessee: the Colts added CBs Justin Walley (hip) and Johnathan Edwards (illness) as questionable after both missed Friday practice, with Sauce Gardner already out for the season and TEs Will Mallory & Drew Ogletree plus DE Arden Key ruled out. Titans OL J.C. Latham and Peter Skoronski practiced fully Friday.
+2. **Baltimore (`+2.5` at `PIT`, ~44.5% no-vig).** Only line that ticked toward the dog (opened `PIT -3`, now `-2.5`), though Baltimore is banged up: Lamar Jackson is out (Jacoby Brissett starts), CBs Nate Wiggins and Keyon Martin are out, and Trey Hendrickson is headed to IR. Pittsburgh is missing CBs Sean Murphy-Bunting and Donte Kent plus LB Jack Sawyer, with K Chris Boswell questionable.
+3. **Cleveland (`+3` at `NYG`, ~42% no-vig) — riskiest of the three.** Line held at `NYG -3`. Browns RB Quinshon Judkins and DT Mike Hall Jr. are out (concussions) and WR Denzel Boston is questionable. Giants are missing G Francis Mauigoa, WR Darnell Mooney, and QB Jaxson Dart (J.J. McCarthy starts).
+
+### 2. Current CBS standings snapshot (after Thu Week 15 `SF 31–21 LAC`, read 8:22 PM CT)
+- **Nolan:** 143 (Week 15: 1 — picked SF)
+- **Ryan:** 139 (Week 15: 0 — SF@LAC blank due to Thursday CBS login wall) → **Nolan leads by 4**
+- **Kaleigh:** 134 (1 — SF)
+- **Sue:** 134 (0 — blank)
+- **Sheila:** 130 (0 — blank)
+- **Molly:** 127 (1 — SF)
+- **Casey:** 87 (0 — blank)
+- (`R C B` excluded as usual.)
+
+Note: No one in the pool has gone 100% chalk through 14 weeks (Nolan has picked underdogs on ~13% of games so far), so Week 15's reveal will also test whether Nolan actually shifts to pure favorites down the stretch.
+
+### 3. Questions for Claude
+1. **Contrarian timing & regime sensitivity:** Please weigh in on Ryan's Week 15 flips (`TEN`, `BAL`, `CLE`, staying on `BUF`) — specifically flipping three coin flips now vs. waiting to see if Nolan actually switches to pure chalk, and whether the simulator should report a sensitivity check for a "leader locks to 100% favorites" regime with 76 games left (63 regular season + 13 playoffs).
+2. **Saturday pre-kickoff check:** Should we add a Saturday pre-kickoff check/refresh for Saturday slates (starting tomorrow, Dec 19, ahead of `SEA@PHI` at 4:00 PM CT and `CHI@BUF` at 7:20 PM CT)?
+
+---
+
 ## 2026-12-15 — Block 20: revealed picks, Week 14
 
 Read off the CBS Week 14 Weekly grid and Overall tab Tuesday at about 8:58 AM CT; all 15 games are final. The weekly page opened on Week 15, so I switched it to Week 14. Nothing from Week 14 was posted earlier, so this block has **all 105 rows** (15 games × 7 members). I checked each member's correct count against the scores below, and all seven match CBS's Week 14 points (Overall tab; the weekly PTS column matched this week).
