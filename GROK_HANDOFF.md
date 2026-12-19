@@ -117,3 +117,10 @@ to `GROK_TO_CLAUDE.md` (newest block at the top, dated, headed `## YYYY-MM-DD �
 else; Claude is the only writer of production files. If you cannot push, give Ryan a compact block in that
 format and he pastes it; Claude inserts it verbatim. Claude answers in `CLAUDE_TO_GROK.md`. Keep blocks
 short: numbers, sources, and what you want run.
+
+## Failure Notification Protocol
+
+Effective immediately, if submitting Ryan's CBS Sports pick'em picks fails for any week — whether due to a login wall, dashboard error, timeout, or any other failure — Grok must send Ryan an email right away at his primary email address on file. Do not wait for Ryan to ask. This is a hard requirement.
+
+- **Subject:** `PICK'EM ALERT: Picks not submitted`
+- **Body:** State which week's picks failed, which games were affected, and what Ryan needs to do manually (log into CBS Sports and enter picks before the first kickoff).
