@@ -162,8 +162,12 @@ def live_standings(standings, all_games, season, week):
         last = {}
         for r in csv.DictReader(open(log, newline="")):
             if int(r["season"]) == season and int(r["week"]) == week: last[r["game_id"]] = r["recommendation"]
+        ovp = os.path.join(HERE, "pick_overrides.json")
+        ov = json.load(open(ovp)) if os.path.exists(ovp) else {}
         for gid, w in won.items():
-            if (gid, "Ryan") not in seen and gid in last: out["Ryan"] = out["Ryan"] + int(last[gid] == w)
+            if (gid, "Ryan") not in seen and gid in last:
+                mine = ov[gid]["pick"] if isinstance(ov.get(gid), dict) and ov[gid].get("pick") else last[gid]
+                out["Ryan"] = out["Ryan"] + int(mine == w)
     return out
 
 def locked_picks(games, idx, season, week, now=None):

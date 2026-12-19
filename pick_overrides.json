@@ -1,0 +1,9 @@
+{
+ "_doc": "Ryan's explicit pick overrides. Key = game_id. Applied by build_dashboard.py to games[].pick (what Grok enters) while the game is unplayed; the engine's own call is kept in pick_override.engine_pick. Claude writes this file on Ryan's instruction only.",
+ "2026_15_IND_TEN": {
+  "pick": "TEN",
+  "by": "Ryan",
+  "set_at": "2026-12-19T02:42:43Z",
+  "note": "Ryan's chosen single underdog for Week 15 (voice call Dec 18, 8:40 PM CT): coin-flip price, Colts secondary depleted, model cost ~0. BAL and CLE revert to favorites."
+ }
+}

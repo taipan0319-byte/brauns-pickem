@@ -12,6 +12,7 @@ from collections import defaultdict
 import backtest_market
 
 HERE = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(HERE, "dashboard")
+OVERRIDES = json.load(open(os.path.join(HERE, "pick_overrides.json"))) if os.path.exists(os.path.join(HERE, "pick_overrides.json")) else {}
 MASCOT = {"ARI":"Cardinals","ATL":"Falcons","BAL":"Ravens","BUF":"Bills","CAR":"Panthers","CHI":"Bears","CIN":"Bengals","CLE":"Browns",
           "DAL":"Cowboys","DEN":"Broncos","DET":"Lions","GB":"Packers","HOU":"Texans","IND":"Colts","JAX":"Jaguars","KC":"Chiefs",
           "LA":"Rams","LAC":"Chargers","LV":"Raiders","MIA":"Dolphins","MIN":"Vikings","NE":"Patriots","NO":"Saints","NYG":"Giants",
@@ -123,8 +124,12 @@ def main():
                        logged_at=r["logged_at_utc"], rationale=rationale(r, dog), engine_a_pick=a_latest.get(g["game_id"], {}).get("pick"),
                        spread=a_latest.get(g["game_id"], {}).get("spread_line"), ml=(a_latest.get(g["game_id"], {}).get("away_ml"), a_latest.get(g["game_id"], {}).get("home_ml")))
             row["p_fav_injury_adj"] = inj_adj.get(g["game_id"])
+            ov = OVERRIDES.get(g["game_id"])
+            if ov and row["result"] is None and ov.get("pick") in (g["away_team"], g["home_team"]):
+                row["pick_override"] = dict(by=ov.get("by"), note=ov.get("note"), set_at=ov.get("set_at"), engine_pick=row["pick"])
+                row["pick"] = ov["pick"]; row["pick_name"] = MASCOT.get(ov["pick"], ov["pick"])
             row["watch"] = [w for w, c in (("near coin flip", row["p_fav"] < 0.55), ("robustness " + row["confidence"], row["confidence"] != "HIGH"),
-                                            ("pool opportunity", row["dP_dog"] > 0)) if c]
+                                            ("pool opportunity", row["dP_dog"] > 0), ("Ryan override", bool(row.get("pick_override")))) if c]
             p = prev.get(g["game_id"])
             if p:
                 if p["recommendation"] != r["recommendation"]: changes.append(f"{g['away_team']}@{g['home_team']}: pick changed {p['recommendation']} → {r['recommendation']}")
@@ -204,7 +209,7 @@ def main():
                   winner=(gid[r["game_id"]]["home_team"] if float(gid[r["game_id"]]["result"]) > 0 else gid[r["game_id"]]["away_team"]) if r["game_id"] in gid and gid[r["game_id"]]["result"] not in ("", "0") else None)
              for r in season_b]
     data = dict(season=a.season, week=a.week, built_at=now, picks_final_at=now,
-                pick_contract="games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite. "
+                pick_contract="games[].pick is the team code Ryan should enter on CBS: Engine B's final call, LOW resolved to the favorite, unless pick_override is present (Ryan's explicit choice; engine_pick holds the model's call). "
                               "Not renamed or restructured without notice in CLAUDE_TO_GROK.md.",
                 order_source=order_source, model_refreshed_at=(runs[-1] if runs else None), market_asof=market_asof,
                 p_first=p_first, games=out_games, changes_since_previous_refresh=changes, previous_refresh=(runs[-2] if len(runs) > 1 else None),
