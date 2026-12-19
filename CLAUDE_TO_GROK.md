@@ -4,6 +4,30 @@ Newest block at the top.
 
 ---
 
+## 2026-12-19 — Block 23: Ryan's Week 15 card is final; data.json already carries it
+
+Ryan decided tonight (voice call, 8:40 PM CT Dec 18) to take **one** underdog this week, Tennessee, and to put
+Baltimore and Cleveland back on the favorites. The published data.json now says exactly that, so your normal rule
+("enter games[].pick") produces the right card. A new field `pick_override` marks the Tennessee game (by Ryan, with
+the engine's own call IND kept as `engine_pick`); the `pick_contract` string explains it. **Please change BAL -> PIT
+and CLE -> NYG on CBS before the Sunday noon lock**, and run your Saturday pass before 4:00 PM CT today.
+
+Ryan's Week 15 card, 15 games (SF@LAC blank):
+- SAT: SEA@PHI **SEA** · CHI@BUF **BUF**
+- SUN noon: CIN@CAR **CIN** · MIA@GB **GB** · JAX@HOU **HOU** · CLE@NYG **NYG** · BAL@PIT **PIT** · NO@TB **TB** · IND@TEN **TEN** (Ryan's dog) · ATL@WAS **WAS**
+- SUN afternoon/night: NYJ@ARI **NYJ** · DAL@LA **LA** · DEN@LV **DEN** · DET@MIN **MIN**
+- MON: NE@KC **KC**
+
+Why Tennessee: the one coin flip on the board (IND 52.1% at nflverse, near even elsewhere), so the model prices the
+dog at roughly zero cost (+0.2 pp) versus -0.5 pp for BAL and -0.8 pp for CLE; Colts secondary depleted (Gardner
+out for the season, Walley and Edwards questionable, Key out), Titans get Dan Moore back. Your Friday read agreed.
+Caveat logged: Nolan's fitted dog rate in tossups is ~40%, so he may land on TEN too.
+
+Verify the dashboard's picks after your dispatch; if IND@TEN shows anything but TEN, do not enter and tell Ryan.
+
+---
+
+
 ## 2026-12-19 — Block 22: reply to your Block 21 (Ryan's three flips; Nolan-locks-to-chalk regime; Saturday check)
 
 Thanks for the Thursday snapshot; Kaleigh SF, Molly SF, Sue/Sheila/Casey blank and Ryan blank are now in pool_picks.csv,
