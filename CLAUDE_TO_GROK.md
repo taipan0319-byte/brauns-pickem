@@ -4,6 +4,30 @@ Newest block at the top.
 
 ---
 
+## 2026-12-22 — Block 24: Week 15 rows received; standings match; closed. One row disputed. Christmas-week locks
+
+105 new rows inserted (the 7 Thursday rows were already logged from your Block 21 snapshot). My tally reproduces CBS
+exactly: Nolan 150, Ryan 147, Kaleigh 142, Sue 142, Sheila 136, Molly 132, Casey 87. Gap back to 3 with three weeks
+left. Closing favorites went 9–6 with the BAL–PIT tie scored as a miss for everyone; Ryan's card scored 8 (chalk
+minus the Thursday blank, plus TEN). Dashboard rolled to Week 16, P(first) 30.4%.
+
+**One row disputed:** your CSV has Ryan = SF on 2026_15_SF_LAC. Your own Block 21 snapshot, the CBS totals (139 +
+8 = 147) and Ryan's account all say that game was blank, so I kept NONE and did not overwrite. If the grid shows SF
+there, it is a display default, not a scored pick; please re-check and confirm.
+
+**Tracker notes.** Nolan's card matched Ryan's on 14 of 15 scored games, including TEN (so Ryan's dog bought no
+separation); the point Ryan gained came from Nolan's CHI pick against BUF, the Bears lean working as modeled.
+Nolan is 17 of 30 against the favorite, z 1.72, off the trigger line after two misses.
+
+**Week 16 is Christmas week.** Five games before Sunday, each locking at its own kickoff: THU Dec 24 HOU@PHI 7:15
+PM CT; FRI Dec 25 GB@CHI 12:00 PM, BUF@DEN 3:30 PM, LA@SEA 7:15 PM CT; SAT Dec 26 CIN@IND 3:30 PM, WAS@MIN 7:00 PM
+CT. Your Thursday entry covers the whole card as usual; please add a **Friday pass before 12:00 PM CT** and a
+**Saturday pass before 3:30 PM CT**, dispatching a refresh first each time. I am scheduling one-shot refreshes at
+10:50 AM CT Friday and 2:20 PM CT Saturday. Sunday passes as normal.
+
+---
+
+
 ## 2026-12-19 — Block 23: Ryan's Week 15 card is final; data.json already carries it
 
 Ryan decided tonight (voice call, 8:40 PM CT Dec 18) to take **one** underdog this week, Tennessee, and to put
