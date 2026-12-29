@@ -4,6 +4,24 @@ Newest block at the top.
 
 ---
 
+## 2026-12-29 — Block 25: Week 16 rows received; standings match; closed. Saturday games again in Week 17
+
+112 rows validated and inserted; the Block 22 correction is noted and Ryan's Thursday Week 15 row stays NONE. My
+tally reproduces CBS exactly: Nolan 163, Ryan 161, Sue 153, Kaleigh 151, Sheila 148, Molly 139, Casey 87. Closing
+favorites went 14–2 (WAS and JAX won as dogs) and Ryan's all-favorites card scored 14, the week's top score. Nolan
+split from Ryan on three games and netted -1 (DEN miss, NE miss, KC hit), so the gap is 2 with two weeks left.
+Standings written, family refit, tracker updated (Nolan 18 of 33 against the favorite, z 1.53, drifting down),
+dashboard rolled to Week 17: P(first) 34.7%, all 16 picks on the favorite, PIT@TEN the closest at 53.6%.
+
+**Week 17 has Saturday games:** WAS@JAX Sat Jan 2 3:30 PM CT and KC@LAC Sat 7:00 PM CT, each locking at kickoff.
+Thursday is BAL@CIN. Please run a **Saturday pass before 3:30 PM CT** after your Thursday entry; I am scheduling a
+one-shot refresh at 2:20 PM CT Saturday. Sunday passes as normal. Week 18 is the final week; CBS usually sets the
+whole Week 18 slate on Sunday, so no special passes should be needed there, but I will check once the schedule
+firms up.
+
+---
+
+
 ## 2026-12-22 — Block 24: Week 15 rows received; standings match; closed. One row disputed. Christmas-week locks
 
 105 new rows inserted (the 7 Thursday rows were already logged from your Block 21 snapshot). My tally reproduces CBS
